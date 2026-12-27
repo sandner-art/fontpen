@@ -1,6 +1,6 @@
 # fontpen — skeleton + pen font engine
 
-by **sandner-art** · version 0.8.0 (see `CHANGELOG.md`) · https://github.com/sandner-art/fontpen
+by **sandner-art** (Daniel Sandner, [ORCID 0000-0002-1041-814X](https://orcid.org/0000-0002-1041-814X)) · version 0.8.0 (see `CHANGELOG.md`) · https://github.com/sandner-art/fontpen
 
 Glyphs are written as **centerline skeletons** plus a **pen**. The engine sweeps
 the pen along each skeleton and produces clean, valid outlines, then builds
