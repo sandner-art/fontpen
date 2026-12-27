@@ -7,6 +7,11 @@ authors:
     orcid: "https://orcid.org/0000-0002-1041-814X"
     alias: "sandner-art"
 license: Apache-2.0
+doi: "10.5281/zenodo.25698498"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25698498"
+    description: "Concept DOI: all versions of fontpen on Zenodo"
 version: "0.8.0"
 date-released: "2026-12-27"
 repository-code: "https://github.com/sandner-art/fontpen"

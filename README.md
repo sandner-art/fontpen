@@ -1,5 +1,7 @@
 # fontpen — skeleton + pen font engine
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25698498.svg)](https://doi.org/10.5281/zenodo.25698498)
+
 by **sandner-art** (Daniel Sandner, [ORCID 0000-0002-1041-814X](https://orcid.org/0000-0002-1041-814X)) · version 0.8.0 (see `CHANGELOG.md`) · https://github.com/sandner-art/fontpen
 
 Glyphs are written as **centerline skeletons** plus a **pen**. The engine sweeps
@@ -260,6 +262,10 @@ To archive every release on Zenodo with a DOI: sign in at zenodo.org with GitHub
 open *Settings → GitHub*, switch on `sandner-art/fontpen`, then publish a GitHub
 release (tag `v0.8.0`, …). Zenodo archives the release and mints a DOI (one per
 version plus a concept DOI for all versions) for the README badge.
+
+To cite fontpen (all versions): Sandner, D. *fontpen: skeleton + pen font engine and
+game-font toolchain*. Zenodo. https://doi.org/10.5281/zenodo.25698498. The DOI of
+each single version is on its Zenodo page.
 
 ## Licence
 
