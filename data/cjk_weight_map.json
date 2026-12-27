@@ -1,0 +1,49 @@
+{
+ "scale": 0.9,
+ "ratio": 0.95,
+ "basis": "vertical stem",
+ "weights": {
+  "200": {
+   "gemunu_stem": 46,
+   "target_cjk_vstem_unscaled": 48.6,
+   "mplus1_wght": 278,
+   "noto_wght": 278
+  },
+  "300": {
+   "gemunu_stem": 63.5,
+   "target_cjk_vstem_unscaled": 67.0,
+   "mplus1_wght": 347,
+   "noto_wght": 353
+  },
+  "400": {
+   "gemunu_stem": 81,
+   "target_cjk_vstem_unscaled": 85.5,
+   "mplus1_wght": 405,
+   "noto_wght": 420
+  },
+  "500": {
+   "gemunu_stem": 97.75,
+   "target_cjk_vstem_unscaled": 103.2,
+   "mplus1_wght": 460,
+   "noto_wght": 501
+  },
+  "600": {
+   "gemunu_stem": 114.5,
+   "target_cjk_vstem_unscaled": 120.9,
+   "mplus1_wght": 535,
+   "noto_wght": 628
+  },
+  "700": {
+   "gemunu_stem": 131.25,
+   "target_cjk_vstem_unscaled": 138.5,
+   "mplus1_wght": 661,
+   "noto_wght": 750
+  },
+  "800": {
+   "gemunu_stem": 148,
+   "target_cjk_vstem_unscaled": 156.2,
+   "mplus1_wght": 744,
+   "noto_wght": 873
+  }
+ }
+}

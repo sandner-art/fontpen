@@ -1,0 +1,8 @@
+# Techno variant: squarer corners, thinner horizontals (more contrast), smaller overshoot.
+include squarish_sans.fpn
+master ExtraLight wght=200 sv=46  sh=30 os=3
+master Regular    wght=400 sv=81  sh=50 os=4
+master ExtraBold  wght=800 sv=148 sh=88 os=6
+pen O  wx=sv+3     wy=sh+3     rx=(61+0.79*wx)*0.55  ry=(58+0.77*wy)*0.55  ri=1  k=0.88
+pen o  wx=sv*0.975 wy=sh*0.93  rx=(67+0.72*wx)*0.55  ry=(63+0.72*wy)*0.55  ri=1  k=0.88
+derive jx=(77+0.17*sv)*0.6 jy=(64+0.34*sv)*0.6

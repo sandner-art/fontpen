@@ -1,0 +1,220 @@
+# Squarish Sans — skeleton + pen prototype
+# Proportions and pen values measured from Gemunu Libre (OFL) as a style reference;
+# every outline here is generated from these skeletons, none is copied.
+
+param cap=635 xh=490 asc=675 desc=-190
+
+# One line per weight. sv = vertical stem, sh = horizontal stroke, os = overshoot.
+master ExtraLight wght=200 sv=46  sh=40  os=5
+master Regular    wght=400 sv=81  sh=71  os=7
+master ExtraBold  wght=800 sv=148 sh=129 os=10
+
+# Pens. rx/ry = outer corner radius, ri = inner corner radius, k = squareness
+# (0.552 is a circle; 0.70 gives the squarish, smooth corners of this style).
+# Values that follow from the stem weight: notch depth (dj, cw) and the
+# radius of a curve springing from a stem (jx, jy).
+# Spacing classes for new letters: cap stem / round / diagonal / open-arm side,
+# and the same for lowercase. Fitted from the reference's Latin spacing.
+derive SBs=80-0.099*sv SBr=70-0.099*sv SBd=18-0.08*sv SBa=10-0.05*sv sbs=62-0.11*sv sbr=55-0.099*sv sbd=12-0.06*sv sba=8-0.03*sv
+derive dj=13-0.055*sv cw=7+0.04*sv jx=77+0.17*sv jy=64+0.34*sv
+# Heights inside letters scale with the cap height (cy) or x-height (xy); for this
+# design both are 1. Another family overrides cap/xh and the letters follow.
+derive cy=cap/635 xy=xh/490
+
+pen S  wx=sv       wy=sh       rx=0             ry=0             ri=0                k=0.70
+pen O  wx=sv+3     wy=sh+3     rx=61+0.79*wx    ry=58+0.77*wy    ri=2.5+0.075*sv     k=0.70
+pen s  wx=sv       wy=sh*0.93  rx=0             ry=0             ri=0                k=0.70
+pen o  wx=sv*0.975 wy=sh*0.93  rx=67+0.72*wx    ry=63+0.72*wy    ri=2.5+0.075*sv     k=0.70
+
+# ---------------------------------------------------------------- capitals
+glyph H U+0048 w=369+0.785*sv lsb=80-0.099*sv rsb=80-0.099*sv
+  stroke S  wx/2,0  wx/2,cap
+  stroke S  W-wx/2,0  W-wx/2,cap
+  stroke S  wx/2,322*cy  W-wx/2,322*cy
+
+glyph I U+0049 w=sv lsb=97-0.147*sv rsb=97-0.147*sv
+  stroke S  wx/2,0  wx/2,cap
+
+glyph O U+004F w=367+0.834*sv lsb=70-0.099*sv rsb=70-0.099*sv
+  closed O  wx/2,-os+wy/2  W-wx/2,-os+wy/2  W-wx/2,cap+os-wy/2  wx/2,cap+os-wy/2
+
+glyph D U+0044 w=340+0.872*sv lsb=80-0.099*sv rsb=69-0.097*sv
+  closed O  S.wx/2,wy/2-3:s  W-wx/2,wy/2-3:r1.08  W-wx/2,cap+3-wy/2:r1.08  S.wx/2,cap+3-wy/2:s
+
+glyph E U+0045 w=315+0.501*sv lsb=80-0.099*sv rsb=38-0.050*sv
+  stroke S  W-5,cap-wy/2  wx/2,cap-wy/2:s  wx/2,wy/2:s  W,wy/2
+  stroke S  wx/2,322*cy  W-22,322*cy
+
+glyph F U+0046 w=306+0.461*sv lsb=80-0.099*sv rsb=17-0.048*sv
+  stroke S  W,cap-wy/2  wx/2,cap-wy/2:s  wx/2,0
+  stroke S  wx/2,313*cy  W-17,313*cy
+
+glyph L U+004C w=265+0.667*sv lsb=80-0.099*sv rsb=5
+  stroke S  wx/2,cap  wx/2,wy/2:s  W,wy/2
+
+glyph T U+0054 w=355+0.547*sv lsb=5 rsb=5
+  stroke S  0,cap-wy/2  W,cap-wy/2
+  stroke S  W/2,0  W/2,cap-wy/2
+
+glyph U U+0055 w=369+0.794*sv lsb=70-0.099*sv rsb=69-0.097*sv
+  stroke O  wx/2,cap  wx/2,-os+wy/2  W-wx/2,-os+wy/2  W-wx/2,cap
+
+# ---------------------------------------------------------------- lowercase
+# Where a shoulder or bowl springs from a stem (n h m u b p d q), the curve leaves
+# the stem through a small V-notch — a signature detail of this style.
+# A joint = a filled corner shape carrying the springing curve + the bar stroke.
+# Both are point-compatible across weights; only the notch is a cut, which the
+# variable font leaves out (cuts can't be interpolated).
+
+part notch ex ey sx sy ys xl R
+  # ex: stem edge facing the counter, ey: outer edge of the bar, sx/sy: +1/-1
+  # direction of the bar and side of the joint, ys: where the notch starts on
+  # the stem, xl: outer edge of the springing curve, R: the bar's pen
+  cut  ex-sx*cw,ys+sy*1  ex+sx*0.5,ey-sy*R.wy  xl,ey-sy*jy
+
+part joint ex ey sx sy xl xb R
+  # filled corner whose rounded outer corner is the springing curve
+  fill R  xl,ey-sy*(jy+20)  xl,ey:rx=jx:ry=jy  xb,ey  xb,ey-sy*R.wy  ex,ey-sy*R.wy  ex,ey-sy*(jy+20)
+
+part shoulder ex ey sx sy ys fx fy R
+  # joint + bar along ey to the far leg at fx, which runs to fy
+  let xl=ex-sx*dj xb=xl+sx*min(jx+10,abs(fx-xl)-20)
+  use joint ex=ex ey=ey sx=sx sy=sy xl=xl xb=xb R=R
+  stroke R  xb-sx*5,ey-sy*wy/2  fx,ey-sy*wy/2  fx,fy
+  use notch ex=ex ey=ey sx=sx sy=sy ys=ys xl=xl R=R
+
+glyph o U+006F w=288+0.745*sv lsb=55-0.099*sv rsb=55-0.099*sv
+  closed o  wx/2,-os+wy/2  W-wx/2,-os+wy/2  W-wx/2,xh+os-wy/2  wx/2,xh+os-wy/2
+
+glyph n U+006E w=272+0.834*sv lsb=65-0.099*sv rsb=59-0.128*sv
+  stroke S  wx/2,0  wx/2,xh
+  use shoulder ex=S.wx ey=xh+os sx=1 sy=1 ys=xh fx=W-o.wx/2 fy=0 R=o
+
+glyph h U+0068 w=272+0.832*sv lsb=68-0.166*sv rsb=59-0.126*sv
+  stroke S  wx/2,0  wx/2,asc
+  use shoulder ex=S.wx ey=xh+os sx=1 sy=1 ys=xh+os-o.wy-30 fx=W-o.wx/2 fy=0 R=o
+
+glyph m U+006D w=523+0.695*sv lsb=52-0.048*sv rsb=63-0.206*sv
+  let mid=(S.wx/2+W-o.wx/2)/2
+  stroke S  wx/2,0  wx/2,xh
+  use shoulder ex=S.wx ey=xh+os sx=1 sy=1 ys=xh fx=mid fy=0 R=o
+  use shoulder ex=mid+o.wx/2 ey=xh+os sx=1 sy=1 ys=xh+os-o.wy-30 fx=W-o.wx/2 fy=0 R=o
+
+glyph u U+0075 w=273+0.823*sv lsb=60-0.137*sv rsb=65-0.099*sv
+  stroke S  wx=o.wx  W-wx/2,0  W-wx/2,xh
+  use shoulder ex=W-o.wx ey=-os sx=-1 sy=-1 ys=0 fx=o.wx/2 fy=xh R=o
+
+glyph d U+0064 w=272+0.834*sv lsb=55-0.099*sv rsb=65-0.099*sv
+  let ex=W-o.wx xl=ex+dj xb=xl-min(jx+10,xl-o.wx/2-20)
+  stroke S  wx=o.wx  W-wx/2,0  W-wx/2,asc
+  use joint ex=ex ey=-os sx=-1 sy=-1 xl=xl xb=xb R=o
+  stroke o  xb+5,-os+wy/2  wx/2,-os+wy/2  wx/2,xh+3-wy/2  W-wx/2,xh+3-wy/2
+  use notch ex=ex ey=-os sx=-1 sy=-1 ys=0 xl=xl R=o
+
+glyph q U+0071 w=272+0.834*sv lsb=55-0.099*sv rsb=65-0.099*sv
+  let ex=W-o.wx xl=ex+dj xb=xl-min(jx+10,xl-o.wx/2-20)
+  stroke S  wx=o.wx  W-wx/2,desc  W-wx/2,xh
+  use joint ex=ex ey=-os sx=-1 sy=-1 xl=xl xb=xb R=o
+  stroke o  xb+5,-os+wy/2  wx/2,-os+wy/2  wx/2,xh+3-wy/2  W-wx/2,xh+3-wy/2
+  use notch ex=ex ey=-os sx=-1 sy=-1 ys=-os+o.wy+30 xl=xl R=o
+
+glyph b U+0062 w=272+0.832*sv lsb=63-0.078*sv rsb=54-0.097*sv
+  let ex=S.wx xl=ex-dj xb=xl+min(jx+10,W-o.wx/2-xl-20)
+  stroke S  wx/2,0  wx/2,asc
+  use joint ex=ex ey=xh+os sx=1 sy=1 xl=xl xb=xb R=o
+  stroke o  xb-5,xh+os-wy/2  W-wx/2,xh+os-wy/2  W-wx/2,-os+wy/2  S.wx/2,wy/2
+  use notch ex=ex ey=xh+os sx=1 sy=1 ys=xh+os-o.wy-30 xl=xl R=o
+
+glyph p U+0070 w=272+0.834*sv lsb=65-0.099*sv rsb=55-0.099*sv
+  let ex=S.wx xl=ex-dj xb=xl+min(jx+10,W-o.wx/2-xl-20)
+  stroke S  wx/2,desc  wx/2,xh
+  use joint ex=ex ey=xh+os sx=1 sy=1 xl=xl xb=xb R=o
+  stroke o  xb-5,xh+os-wy/2  W-wx/2,xh+os-wy/2  W-wx/2,-os+wy/2  S.wx/2,wy/2
+  use notch ex=ex ey=xh+os sx=1 sy=1 ys=xh xl=xl R=o
+
+glyph e U+0065 w=279+0.703*sv lsb=59-0.126*sv rsb=49-0.097*sv
+  let barc=(209+0.157*sv)*xy barh=7.1+0.627*sv
+  stroke o  W-wx/2,barc-barh/2  W-wx/2,xh+os-wy/2  wx/2,xh+os-wy/2  wx/2,-os+wy/2  W-(8+0.05*sv),-os+wy/2
+  stroke o  wy=barh  wx/2,barc  W-wx/2,barc
+
+glyph i U+0069 w=2+0.95*sv lsb=76-0.137*sv rsb=76-0.137*sv
+  let dtop=asc-20+0.11*sv dh=20+0.68*sv
+  stroke S  wx=W  W/2,0  W/2,xh
+  stroke S  wx=W  W/2,dtop-dh  W/2,dtop
+
+glyph l U+006C w=2+0.95*sv lsb=77-0.147*sv rsb=76-0.145*sv
+  stroke S  wx=W  W/2,0  W/2,asc
+
+# ---------------------------------------------------------------- more Latin
+# Letters whose shapes the Cyrillic set shares (А В С К М Р Х а с х у).
+
+glyph A U+0041 w=449+0.684*sv lsb=18-0.078*sv rsb=18-0.088*sv
+  let ty=cap+2-S.wy/2 xl0=0.465*sv xl1=W/2-(26+0.288*sv) xr1=W/2+(44+0.265*sv) xr0=W-(6+0.4*sv) by=(199+0.035*sv)*cy
+  stroke S  wx=sv*0.915 cap0=h cap1=h  xl0,0  xl1,ty:rx=32+0.37*sv:ry=81+0.45*sv  xr1,ty:s  xr0,0
+  stroke S  xl0+(xl1-xl0)*by/ty,by  xr0+(xr1-xr0)*by/ty,by
+
+glyph B U+0042 w=340+0.872*sv lsb=80-0.099*sv rsb=80-0.234*sv
+  let ym=323*cy xu=W-15
+  stroke S  wx/2,0  wx/2,cap
+  stroke O  S.wx/2,cap+2-wy/2  xu-wx/2,cap+2-wy/2:r1.08  xu-wx/2,ym:r1.08  S.wx/2,ym
+  stroke O  S.wx/2,ym  W-wx/2,ym:r1.1  W-wx/2,wy/2-3:r1.1  S.wx/2,wy/2-3
+
+glyph C U+0043 w=309+0.491*sv lsb=70-0.118*sv rsb=31-0.128*sv
+  stroke O  W,cap-wy/2  wx/2,cap-wy/2  wx/2,wy/2  W,wy/2
+
+glyph K U+004B w=388+0.882*sv lsb=85-0.099*sv rsb=16-0.107*sv
+  let kx=212+0.57*sv ky=322*cy
+  stroke S  wx/2,0  wx/2,cap
+  stroke S  wx=sv*0.95 cap1=h  S.wx/2,ky  kx,ky:rx=10:ry=10  W-(29.5+0.446*sv),cap
+  stroke S  wx=sv*0.99 cap1=h  S.wx/2,ky  kx,ky:rx=10:ry=10  W-(2+0.515*sv),0
+
+glyph M U+004D w=429+1.048*sv lsb=84-0.196*sv rsb=80-0.166*sv
+  let mw=sv*0.95 T=13+0.67*sv cx=W/2-(0.08*sv-1) yb=235*cy f=0.08*sv xt=13+0.39*sv rr=10+0.62*sv
+  # right diagonal: line from (x0,yb) to (x1,cap); hw = its half width measured horizontally.
+  # It stops at yj, where its right edge meets the stem; above that a filled block with the
+  # stem's rounded corner closes the top, so nothing pokes out of the round corner.
+  let x0=cx+f x1=W-xt dxy=(x1-x0)/(cap-yb) hw=T/2*sqrt(1+dxy*dxy)
+  let yj=yb+(W-mw-hw-x0)/dxy xj=x0+(yj-yb)*dxy
+  stroke S  wx=mw  wx/2,0  wx/2,cap
+  stroke S  wx=mw  W-wx/2,0  W-wx/2,yj
+  stroke S  wx=T wy=T cap0=h cap1=h  xt,cap  cx-f,yb:s  cx+f,yb:s  xj,yj
+  fill S  x1-hw,cap  W,cap:rx=rr:ry=rr  W,yj  xj-hw,yj
+
+glyph N U+004E w=370+0.813*sv lsb=82.5-0.186*sv rsb=82.5-0.186*sv
+  # diagonal from the top-left to the bottom-right corner, its ends cut level with the
+  # cap line and baseline and clipped to the outer edges of the stems (as in the reference)
+  let o=0.238*sv-5.8 hw=(7+0.965*sv)/2 xa=o xb=W-o s=(xb-xa)/cap
+  stroke S  wx=sv*0.92  wx/2,0  wx/2,cap
+  stroke S  wx=sv*0.92  W-wx/2,0  W-wx/2,cap
+  fill S  0,cap  xa+hw,cap  W,(hw-o)/s  W,0  xb-hw,0  0,(xb-hw)/s
+
+glyph P U+0050 w=341+0.754*sv lsb=77-0.048*sv rsb=41-0.177*sv
+  let yb=(289-0.105*sv)*cy
+  stroke S  wx/2,0  wx/2,cap
+  stroke O  S.wx/2,cap+2-wy/2  W-wx/2,cap+2-wy/2:r1.07  W-wx/2,yb:r1.07  S.wx/2,yb
+
+glyph X U+0058 w=476+0.714*sv lsb=23-0.166*sv rsb=23-0.166*sv
+  let hl=56+0.078*sv bl=W/2-2-hl br=W/2-2+hl by=322*cy
+  stroke S  cap0=h cap1=h  12+0.54*sv,cap  bl,by:rx=25+0.35*sv:ry=25+0.35*sv  br,by:rx=25+0.35*sv:ry=25+0.35*sv  W-(3.3+0.505*sv),0
+  stroke S  cap0=h cap1=h  W-(20.5+0.41*sv),cap  br,by:rx=25+0.35*sv:ry=25+0.35*sv  bl,by:rx=25+0.35*sv:ry=25+0.35*sv  3+0.48*sv,0
+
+glyph a U+0061 w=278+0.716*sv lsb=40-0.099*sv rsb=59-0.126*sv
+  let ex=W-o.wx xl=ex+dj xb=xl-min(jx+10,xl-o.wx/2-20) bt=(266+0.215*sv)*xy
+  stroke o  17+0.13*sv,xh+1-wy/2  W-wx/2,xh+1-wy/2  W-wx/2,0
+  use joint ex=ex ey=-os sx=-1 sy=-1 xl=xl xb=xb R=o
+  stroke o  xb+5,-os+wy/2  wx/2,-os+wy/2  wx/2,bt-wy/2  W-wx/2,bt-wy/2
+  use notch ex=ex ey=-os sx=-1 sy=-1 ys=0 xl=xl R=o
+
+glyph c U+0063 w=229+0.589*sv lsb=55-0.099*sv rsb=19-0.029*sv
+  stroke o  W,xh+os-wy/2  wx/2,xh+os-wy/2  wx/2,-os+wy/2  W,-os+wy/2
+
+glyph x U+0078 w=373+0.657*sv lsb=13-0.059*sv rsb=10-0.059*sv
+  let hl=37+0.22*sv bl=W/2-2-hl br=W/2-2+hl by=246*xy
+  stroke o  wx=sv*0.94 cap0=h cap1=h  24+0.42*sv,xh  bl,by:rx=20+0.3*sv:ry=20+0.3*sv  br,by:rx=20+0.3*sv:ry=20+0.3*sv  W-(2.5+0.48*sv),0
+  stroke o  wx=sv*0.94 cap0=h cap1=h  W-(28.5+0.38*sv),xh  br,by:rx=20+0.3*sv:ry=20+0.3*sv  bl,by:rx=20+0.3*sv:ry=20+0.3*sv  3+0.47*sv,0
+
+glyph y U+0079 w=272+0.832*sv lsb=59-0.126*sv rsb=66-0.128*sv
+  stroke o  W-wx/2,xh  W-wx/2,desc-os+wy/2  0.21*sv,desc-os+wy/2
+  use shoulder ex=W-o.wx ey=-os sx=-1 sy=-1 ys=-os+o.wy+30 fx=o.wx/2 fy=xh R=o
+
+glyph space U+0020 w=0 lsb=0 rsb=200

@@ -1,0 +1,413 @@
+# Imported with sheet_import.py from photo-p3.jpg, photo-p1.jpg, photo-p2.jpg (simulated drawing, tests/fake_drawing.py)
+# 78 glyphs drawn at 75 units stroke = weight 400. Each glyph is a
+# skeleton redrawn with pen D: change the pen line or the masters to restyle all of them.
+
+param cap=635 xh=490 asc=675 desc=-190
+
+master ExtraLight wght=200 sv=42 sh=42
+master Regular    wght=400 sv=75 sh=74
+master ExtraBold  wght=800 sv=136 sh=136
+
+# spacing classes: straight / round / diagonal side, capitals and lowercase
+derive SBs=80-0.099*sv SBr=70-0.099*sv SBd=18-0.08*sv sbs=62-0.11*sv sbr=55-0.099*sv sbd=12-0.06*sv
+pen D  wx=sv wy=sh rx=0 ry=0 ri=0 k=0.70
+
+glyph space U+0020 w=0 lsb=0 rsb=200
+
+glyph exclam U+0021 w=67+D.wx lsb=SBs rsb=SBs
+  stroke D  D.wx/2+26,cap  D.wx/2+26,173
+  fill D  D.wx/2+5-D.wx*0.6,(43)-D.wx*0.6  D.wx/2+5+D.wx*0.6,(43)-D.wx*0.6  D.wx/2+5+D.wx*0.6,(43)+D.wx*0.6  D.wx/2+5-D.wx*0.6,(43)+D.wx*0.6
+
+glyph comma U+002C w=94+D.wx lsb=sbd rsb=sbs
+  stroke D  D.wx/2+104,125  D.wx/2+6,-131
+
+glyph period U+002E w=-3+D.wx lsb=sbs rsb=sbs
+  fill D  D.wx/2-1-D.wx*0.5,(64)-D.wx*0.5  D.wx/2-1+D.wx*0.5,(64)-D.wx*0.5  D.wx/2-1+D.wx*0.5,(64)+D.wx*0.5  D.wx/2-1-D.wx*0.5,(64)+D.wx*0.5
+
+glyph zero U+0030 w=355+D.wx lsb=SBs rsb=SBs
+  closed D  D.wx/2+256,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+304,552:rx=900:ry=900:ri=900  D.wx/2+344,449:rx=900:ry=900:ri=900  D.wx/2+343,181:rx=900:ry=900:ri=900  D.wx/2+305,91:rx=900:ry=900:ri=900  D.wx/2+238,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+125,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+44,107:rx=900:ry=900:ri=900  D.wx/2+10,173:rx=900:ry=900:ri=900  D.wx/2+11,415:rx=900:ry=900:ri=900  D.wx/2+49,529:rx=900:ry=900:ri=900  D.wx/2+109,cap-D.wy/2:rx=900:ry=900:ri=900
+
+glyph one U+0031 w=353+D.wx lsb=SBr rsb=SBd
+  stroke D  D.wx/2-10,cap-D.wy/2  D.wx/2+198,cap-D.wy/2  D.wx/2+198,37
+  stroke D  D.wx/2-14,D.wy/2  D.wx/2+390,D.wy/2
+  fill D  D.wx/2+194-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+194+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+194+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+194-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+
+glyph two U+0032 w=383+D.wx lsb=SBd rsb=SBr
+  stroke D  D.wx/2+11,cap-D.wy/2  D.wx/2+231,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+318,551:rx=900:ry=900:ri=900  D.wx/2+343,470:rx=900:ry=900:ri=900  D.wx/2+343,382:rx=900:ry=900:ri=900  D.wx/2+315,327:rx=900:ry=900:ri=900  D.wx/2+86,117  D.wx/2+64,41
+  stroke D  D.wx/2-36,D.wy/2  D.wx/2+407,D.wy/2
+  fill D  D.wx/2+64-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+64+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+64+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+64-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+
+glyph three U+0033 w=380+D.wx lsb=SBr rsb=SBs
+  stroke D  D.wx/2+7,629  D.wx/2+246,629:rx=900:ry=900:ri=900  D.wx/2+318,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+347,562:rx=900:ry=900:ri=900  D.wx/2+347,484:rx=900:ry=900:ri=900  D.wx/2+283,364
+  stroke D  D.wx/2+283,358  D.wx/2+103,358
+  stroke D  D.wx/2+283,364  D.wx/2+353,293:rx=900:ry=900:ri=900  D.wx/2+371,236:rx=900:ry=900:ri=900  D.wx/2+371,151:rx=900:ry=900:ri=900  D.wx/2+326,84:rx=900:ry=900:ri=900  D.wx/2+255,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+139,D.wy/2:rx=900:ry=900:ri=900  D.wx/2-24,91
+  fill D  D.wx/2+283-D.wx*0.46,(364)-D.wx*0.46:c  D.wx/2+283+D.wx*0.46,(364)-D.wx*0.46:c  D.wx/2+283+D.wx*0.46,(364)+D.wx*0.46:c  D.wx/2+283-D.wx*0.46,(364)+D.wx*0.46:c
+
+glyph four U+0034 w=431+D.wx lsb=SBd rsb=SBd
+  closed D  D.wx/2+299,188  D.wx/2+299,568  D.wx/2+213,541:rx=900:ry=900:ri=900  D.wx/2+38,250:rx=900:ry=900:ri=900  D.wx/2+38,178
+  stroke D  D.wx/2+337,341  D.wx/2+314,189:rx=900:ry=900:ri=900  D.wx/2+314,0
+
+glyph five U+0035 w=388+D.wx lsb=SBd rsb=SBr
+  stroke D  D.wx/2+402,cap-D.wy/2  D.wx/2+83,cap-D.wy/2  D.wx/2+83,323
+  stroke D  D.wx/2+82,386  D.wx/2+223,386:rx=900:ry=900:ri=900  D.wx/2+315,340:rx=900:ry=900:ri=900  D.wx/2+378,256:rx=900:ry=900:ri=900  D.wx/2+378,142:rx=900:ry=900:ri=900  D.wx/2+333,D.wy/2:rx=900:ry=900:ri=900  D.wx/2-2,D.wy/2
+  fill D  D.wx/2+82-D.wx*0.46,(387)-D.wx*0.46:c  D.wx/2+82+D.wx*0.46,(387)-D.wx*0.46:c  D.wx/2+82+D.wx*0.46,(387)+D.wx*0.46:c  D.wx/2+82-D.wx*0.46,(387)+D.wx*0.46:c
+
+glyph six U+0036 w=351+D.wx lsb=SBr rsb=SBs
+  closed D  D.wx/2+14,320  D.wx/2+175,382:rx=900:ry=900:ri=900  D.wx/2+249,382:rx=900:ry=900:ri=900  D.wx/2+300,358:rx=900:ry=900:ri=900  D.wx/2+344,306:rx=900:ry=900:ri=900  D.wx/2+344,147:rx=900:ry=900:ri=900  D.wx/2+318,82:rx=900:ry=900:ri=900  D.wx/2+279,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+97,67:rx=900:ry=900:ri=900  D.wx/2+54,114:rx=900:ry=900:ri=900  D.wx/2+22,186:rx=900:ry=900:ri=900
+  stroke D  D.wx/2+362,cap-D.wy/2  D.wx/2+101,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+13,457:rx=900:ry=900:ri=900  D.wx/2+13,320
+  fill D  D.wx/2+14-D.wx*0.46,(320)-D.wx*0.46:c  D.wx/2+14+D.wx*0.46,(320)-D.wx*0.46:c  D.wx/2+14+D.wx*0.46,(320)+D.wx*0.46:c  D.wx/2+14-D.wx*0.46,(320)+D.wx*0.46:c
+
+glyph seven U+0037 w=370+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+402,cap-D.wy/2  D.wx/2-36,cap-D.wy/2
+  stroke D  D.wx/2+305,604  D.wx/2+305,520  D.wx/2+171,160  D.wx/2+88,-27
+  fill D  D.wx/2+311-D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+311+D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+311+D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c  D.wx/2+311-D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c
+
+glyph eight U+0038 w=354+D.wx lsb=SBr rsb=SBs
+  stroke D  D.wx/2+112,343  D.wx/2+101,376  D.wx/2+55,410  D.wx/2+41,445:rx=900:ry=900:ri=900  D.wx/2+41,531:rx=900:ry=900:ri=900  D.wx/2+87,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+289,cap-D.wy/2  D.wx/2+338,515:rx=900:ry=900:ri=900  D.wx/2+338,425:rx=900:ry=900:ri=900  D.wx/2+263,336
+  stroke D  D.wx/2+112,340  D.wx/2+263,340
+  stroke D  D.wx/2+112,343  D.wx/2+24,248:rx=900:ry=900:ri=900  D.wx/2+2,151:rx=900:ry=900:ri=900  D.wx/2+14,96:rx=900:ry=900:ri=900  D.wx/2+53,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+318,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+346,112:rx=900:ry=900:ri=900  D.wx/2+346,239:rx=900:ry=900:ri=900  D.wx/2+263,336
+  fill D  D.wx/2+112-D.wx*0.46,(343)-D.wx*0.46:c  D.wx/2+112+D.wx*0.46,(343)-D.wx*0.46:c  D.wx/2+112+D.wx*0.46,(343)+D.wx*0.46:c  D.wx/2+112-D.wx*0.46,(343)+D.wx*0.46:c
+  fill D  D.wx/2+263-D.wx*0.46,(336)-D.wx*0.46:c  D.wx/2+263+D.wx*0.46,(336)-D.wx*0.46:c  D.wx/2+263+D.wx*0.46,(336)+D.wx*0.46:c  D.wx/2+263-D.wx*0.46,(336)+D.wx*0.46:c
+
+glyph nine U+0039 w=359+D.wx lsb=SBs rsb=SBs
+  closed D  D.wx/2+340,309  D.wx/2+340,487:rx=900:ry=900:ri=900  D.wx/2+281,cap-D.wy/2  D.wx/2+51,cap-D.wy/2  D.wx/2+12,511:rx=900:ry=900:ri=900  D.wx/2+14,329:rx=900:ry=900:ri=900  D.wx/2+60,277:rx=900:ry=900:ri=900  D.wx/2+103,254:rx=900:ry=900:ri=900  D.wx/2+182,254:rx=900:ry=900:ri=900
+  stroke D  D.wx/2+337,309  D.wx/2+337,155:rx=900:ry=900:ri=900  D.wx/2+264,D.wy/2:rx=900:ry=900:ri=900  D.wx/2-4,D.wy/2
+  fill D  D.wx/2+345-D.wx*0.46,(309)-D.wx*0.46:c  D.wx/2+345+D.wx*0.46,(309)-D.wx*0.46:c  D.wx/2+345+D.wx*0.46,(309)+D.wx*0.46:c  D.wx/2+345-D.wx*0.46,(309)+D.wx*0.46:c
+
+glyph question U+003F w=291+D.wx lsb=SBd rsb=SBr
+  stroke D  D.wx/2-22,556  D.wx/2+127,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+226,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+278,xh+D.wy/2:rx=900:ry=900:ri=900  D.wx/2+279,425:rx=900:ry=900:ri=900  D.wx/2+145,302:rx=900:ry=900:ri=900  D.wx/2+145,142
+  fill D  D.wx/2+140-D.wx*0.5,(54)-D.wx*0.5  D.wx/2+140+D.wx*0.5,(54)-D.wx*0.5  D.wx/2+140+D.wx*0.5,(54)+D.wx*0.5  D.wx/2+140-D.wx*0.5,(54)+D.wx*0.5
+
+glyph A U+0041 w=576+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+542,0  D.wx/2+458,217  D.wx/2+425,233  D.wx/2+425,315  D.wx/2+305,cap-D.wy/2  D.wx/2+238,cap-D.wy/2  D.wx/2+212,556:rx=900:ry=900:ri=900  D.wx/2+128,314:rx=900:ry=900:ri=900  D.wx/2+128,221  D.wx/2+101,200  D.wx/2+37,0
+  stroke D  D.wx/2+429,227  D.wx/2+124,227
+  fill D  D.wx/2+429-D.wx*0.46,(233)-D.wx*0.46:c  D.wx/2+429+D.wx*0.46,(233)-D.wx*0.46:c  D.wx/2+429+D.wx*0.46,(233)+D.wx*0.46:c  D.wx/2+429-D.wx*0.46,(233)+D.wx*0.46:c
+  fill D  D.wx/2+124-D.wx*0.46,(221)-D.wx*0.46:c  D.wx/2+124+D.wx*0.46,(221)-D.wx*0.46:c  D.wx/2+124+D.wx*0.46,(221)+D.wx*0.46:c  D.wx/2+124-D.wx*0.46,(221)+D.wx*0.46:c
+
+glyph B U+0042 w=423+D.wx lsb=SBd rsb=SBs
+  stroke D  D.wx/2+342,333  D.wx/2+405,442:rx=900:ry=900:ri=900  D.wx/2+404,561:rx=900:ry=900:ri=900  D.wx/2+329,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+65,cap-D.wy/2  D.wx/2+62,32
+  stroke D  D.wx/2+71,338  D.wx/2+342,338
+  stroke D  D.wx/2+342,333  D.wx/2+400,267  D.wx/2+420,206:rx=900:ry=900:ri=900  D.wx/2+420,136:rx=900:ry=900:ri=900  D.wx/2+388,68  D.wx/2-23,D.wy/2
+  fill D  D.wx/2+71-D.wx*0.46,(343)-D.wx*0.46:c  D.wx/2+71+D.wx*0.46,(343)-D.wx*0.46:c  D.wx/2+71+D.wx*0.46,(343)+D.wx*0.46:c  D.wx/2+71-D.wx*0.46,(343)+D.wx*0.46:c
+  fill D  D.wx/2+342-D.wx*0.46,(333)-D.wx*0.46:c  D.wx/2+342+D.wx*0.46,(333)-D.wx*0.46:c  D.wx/2+342+D.wx*0.46,(333)+D.wx*0.46:c  D.wx/2+342-D.wx*0.46,(333)+D.wx*0.46:c
+  fill D  D.wx/2+49-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+49+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+49+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+49-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+
+glyph C U+0043 w=469+D.wx lsb=SBr rsb=SBr
+  stroke D  D.wx/2+489,516  D.wx/2+373,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+171,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+98,557:rx=900:ry=900:ri=900  D.wx/2+50,497:rx=900:ry=900:ri=900  D.wx/2+7,386:rx=900:ry=900:ri=900  D.wx/2+8,203:rx=900:ry=900:ri=900  D.wx/2+42,129:rx=900:ry=900:ri=900  D.wx/2+88,76:rx=900:ry=900:ri=900  D.wx/2+161,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+367,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+498,103
+
+glyph D U+0044 w=482+D.wx lsb=SBs rsb=SBr
+  closed D  D.wx/2+296,628:rx=900:ry=900:ri=900  D.wx/2+355,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+402,555:rx=900:ry=900:ri=900  D.wx/2+470,429:rx=900:ry=900:ri=900  D.wx/2+470,247:rx=900:ry=900:ri=900  D.wx/2+428,147:rx=900:ry=900:ri=900  D.wx/2+356,89:rx=900:ry=900:ri=900  D.wx/2+248,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+7,68  D.wx/2+7,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+32,627:rx=900:ry=900:ri=900
+
+glyph E U+0045 w=339+D.wx lsb=SBs rsb=SBr
+  stroke D  D.wx/2+373,cap-D.wy/2  D.wx/2+14,cap-D.wy/2  D.wx/2+10,88:rx=900:ry=900:ri=900  D.wx/2+28,D.wy/2  D.wx/2+370,D.wy/2
+  stroke D  D.wx/2+11,329  D.wx/2+347,329
+  fill D  D.wx/2+11-D.wx*0.46,(330)-D.wx*0.46:c  D.wx/2+11+D.wx*0.46,(330)-D.wx*0.46:c  D.wx/2+11+D.wx*0.46,(330)+D.wx*0.46:c  D.wx/2+11-D.wx*0.46,(330)+D.wx*0.46:c
+
+glyph F U+0046 w=403+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+431,cap-D.wy/2  D.wx/2+69,cap-D.wy/2  D.wx/2+66,0
+  stroke D  D.wx/2+71,351  D.wx/2+379,351
+  fill D  D.wx/2+71-D.wx*0.46,(353)-D.wx*0.46:c  D.wx/2+71+D.wx*0.46,(353)-D.wx*0.46:c  D.wx/2+71+D.wx*0.46,(353)+D.wx*0.46:c  D.wx/2+71-D.wx*0.46,(353)+D.wx*0.46:c
+
+glyph G U+0047 w=483+D.wx lsb=SBr rsb=SBr
+  stroke D  D.wx/2+508,542  D.wx/2+301,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+158,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+55,515:rx=900:ry=900:ri=900  D.wx/2+12,436:rx=900:ry=900:ri=900  D.wx/2+14,166:rx=900:ry=900:ri=900  D.wx/2+73,89:rx=900:ry=900:ri=900  D.wx/2+149,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+439,D.wy/2  D.wx/2+458,146:rx=900:ry=900:ri=900  D.wx/2+458,272  D.wx/2+425,286:rx=900:ry=900:ri=900  D.wx/2+294,317
+
+glyph H U+0048 w=446+D.wx lsb=SBs rsb=SBs
+  stroke D  D.wx/2+10,cap  D.wx/2+10,0
+  stroke D  D.wx/2+420,cap  D.wx/2+419,-30
+  stroke D  D.wx/2+24,335  D.wx/2+422,335
+  fill D  D.wx/2+24-D.wx*0.46,(342)-D.wx*0.46:c  D.wx/2+24+D.wx*0.46,(342)-D.wx*0.46:c  D.wx/2+24+D.wx*0.46,(342)+D.wx*0.46:c  D.wx/2+24-D.wx*0.46,(342)+D.wx*0.46:c
+  fill D  D.wx/2+422-D.wx*0.46,(327)-D.wx*0.46:c  D.wx/2+422+D.wx*0.46,(327)-D.wx*0.46:c  D.wx/2+422+D.wx*0.46,(327)+D.wx*0.46:c  D.wx/2+422-D.wx*0.46,(327)+D.wx*0.46:c
+
+glyph I U+0049 w=68+D.wx lsb=SBs rsb=SBr
+  stroke D  D.wx/2+13,669  D.wx/2+21,521  D.wx/2+24,0
+
+glyph J U+004A w=163+D.wx lsb=SBd rsb=SBs
+  stroke D  D.wx/2+155,cap  D.wx/2+154,-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+114,-110:rx=900:ry=900:ri=900  D.wx/2-37,desc+D.wy/2
+
+glyph K U+004B w=508+D.wx lsb=SBs rsb=SBd
+  stroke D  D.wx/2+473,683  D.wx/2+386,cap-D.wy/2  D.wx/2+145,387  D.wx/2+131,350
+  stroke D  D.wx/2+38,cap  D.wx/2+37,0
+  stroke D  D.wx/2+131,349  D.wx/2+35,349
+  stroke D  D.wx/2+131,350  D.wx/2+143,317  D.wx/2+391,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+507,-34
+  fill D  D.wx/2+131-D.wx*0.46,(350)-D.wx*0.46:c  D.wx/2+131+D.wx*0.46,(350)-D.wx*0.46:c  D.wx/2+131+D.wx*0.46,(350)+D.wx*0.46:c  D.wx/2+131-D.wx*0.46,(350)+D.wx*0.46:c
+  fill D  D.wx/2+35-D.wx*0.46,(348)-D.wx*0.46:c  D.wx/2+35+D.wx*0.46,(348)-D.wx*0.46:c  D.wx/2+35+D.wx*0.46,(348)+D.wx*0.46:c  D.wx/2+35-D.wx*0.46,(348)+D.wx*0.46:c
+
+glyph L U+004C w=383+D.wx lsb=SBs rsb=SBd
+  stroke D  D.wx/2+30,cap  D.wx/2+32,35
+  stroke D  D.wx/2-18,D.wy/2  D.wx/2+412,D.wy/2
+  fill D  D.wx/2+40-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+40+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+40+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+40-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+
+glyph M U+004D w=519+D.wx lsb=SBs rsb=SBs
+  stroke D  D.wx/2+506,0  D.wx/2+506,cap-D.wy/2  D.wx/2+477,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+428,563:rx=900:ry=900:ri=900  D.wx/2+294,210:rx=900:ry=900:ri=900  D.wx/2+259,193:rx=900:ry=900:ri=900  D.wx/2+222,215:rx=900:ry=900:ri=900  D.wx/2+91,565:rx=900:ry=900:ri=900  D.wx/2+24,cap-D.wy/2  D.wx/2+11,546:rx=900:ry=900:ri=900  D.wx/2+11,0
+
+glyph N U+004E w=446+D.wx lsb=SBs rsb=SBs
+  stroke D  D.wx/2+406,cap  D.wx/2+404,59
+  stroke D  D.wx/2+10,0  D.wx/2+9,535:rx=900:ry=900:ri=900  D.wx/2+20,553  D.wx/2+80,535:rx=900:ry=900:ri=900  D.wx/2+326,79  D.wx/2+450,D.wy/2
+  fill D  D.wx/2+397-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+397+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+397+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+397-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+
+glyph O U+004F w=494+D.wx lsb=SBr rsb=SBr
+  closed D  D.wx/2+319,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+400,554:rx=900:ry=900:ri=900  D.wx/2+457,480:rx=900:ry=900:ri=900  D.wx/2+485,361:rx=900:ry=900:ri=900  D.wx/2+485,243:rx=900:ry=900:ri=900  D.wx/2+446,146:rx=900:ry=900:ri=900  D.wx/2+388,72:rx=900:ry=900:ri=900  D.wx/2+308,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+106,70:rx=900:ry=900:ri=900  D.wx/2+36,154:rx=900:ry=900:ri=900  D.wx/2+9,257:rx=900:ry=900:ri=900  D.wx/2+9,397:rx=900:ry=900:ri=900  D.wx/2+51,499:rx=900:ry=900:ri=900  D.wx/2+132,cap-D.wy/2:rx=900:ry=900:ri=900
+
+glyph P U+0050 w=324+D.wx lsb=SBs rsb=SBr
+  closed D  D.wx/2+9,290  D.wx/2+9,cap-D.wy/2  D.wx/2+271,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+310,530:rx=900:ry=900:ri=900  D.wx/2+325,460:rx=900:ry=900:ri=900  D.wx/2+296,360:rx=900:ry=900:ri=900  D.wx/2+246,319:rx=900:ry=900:ri=900  D.wx/2+194,301:rx=900:ry=900:ri=900
+  stroke D  D.wx/2+9,290  D.wx/2+9,0
+  fill D  D.wx/2+14-D.wx*0.46,(290)-D.wx*0.46:c  D.wx/2+14+D.wx*0.46,(290)-D.wx*0.46:c  D.wx/2+14+D.wx*0.46,(290)+D.wx*0.46:c  D.wx/2+14-D.wx*0.46,(290)+D.wx*0.46:c
+
+glyph Q U+0051 w=483+D.wx lsb=SBs rsb=SBr
+  closed D  D.wx/2+318,6  D.wx/2+410,83:rx=900:ry=900:ri=900  D.wx/2+472,168:rx=900:ry=900:ri=900  D.wx/2+472,401:rx=900:ry=900:ri=900  D.wx/2+435,481:rx=900:ry=900:ri=900  D.wx/2+373,548:rx=900:ry=900:ri=900  D.wx/2+259,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+167,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+83,534:rx=900:ry=900:ri=900  D.wx/2+16,459:rx=900:ry=900:ri=900  D.wx/2+11,345  D.wx/2+11,173:rx=900:ry=900:ri=900  D.wx/2+44,95:rx=900:ry=900:ri=900  D.wx/2+105,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+172,10:rx=900:ry=900:ri=900
+  stroke D  D.wx/2+318,0  D.wx/2+364,-85:rx=900:ry=900:ri=900  D.wx/2+444,desc
+  fill D  D.wx/2+318-D.wx*0.46,(6)-D.wx*0.46:c  D.wx/2+318+D.wx*0.46,(6)-D.wx*0.46:c  D.wx/2+318+D.wx*0.46,(6)+D.wx*0.46:c  D.wx/2+318-D.wx*0.46,(6)+D.wx*0.46:c
+
+glyph R U+0052 w=515+D.wx lsb=SBs rsb=SBd
+  stroke D  D.wx/2+292,330  D.wx/2+358,427:rx=900:ry=900:ri=900  D.wx/2+358,503:rx=900:ry=900:ri=900  D.wx/2+342,cap-D.wy/2  D.wx/2+37,cap-D.wy/2  D.wx/2+37,0
+  stroke D  D.wx/2+292,329  D.wx/2+42,329
+  stroke D  D.wx/2+292,330  D.wx/2+303,295  D.wx/2+375,205:rx=900:ry=900:ri=900  D.wx/2+453,0
+  fill D  D.wx/2+292-D.wx*0.46,(330)-D.wx*0.46:c  D.wx/2+292+D.wx*0.46,(330)-D.wx*0.46:c  D.wx/2+292+D.wx*0.46,(330)+D.wx*0.46:c  D.wx/2+292-D.wx*0.46,(330)+D.wx*0.46:c
+  fill D  D.wx/2+42-D.wx*0.46,(328)-D.wx*0.46:c  D.wx/2+42+D.wx*0.46,(328)-D.wx*0.46:c  D.wx/2+42+D.wx*0.46,(328)+D.wx*0.46:c  D.wx/2+42-D.wx*0.46,(328)+D.wx*0.46:c
+
+glyph S U+0053 w=416+D.wx lsb=SBr rsb=SBr
+  stroke D  D.wx/2+416,631  D.wx/2+175,633:rx=900:ry=900:ri=900  D.wx/2+92,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+53,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+32,497:rx=900:ry=900:ri=900  D.wx/2+32,426:rx=900:ry=900:ri=900  D.wx/2+72,393:rx=900:ry=900:ri=900  D.wx/2+292,342:rx=900:ry=900:ri=900  D.wx/2+377,294:rx=900:ry=900:ri=900  D.wx/2+407,256:rx=900:ry=900:ri=900  D.wx/2+407,133:rx=900:ry=900:ri=900  D.wx/2+381,84:rx=900:ry=900:ri=900  D.wx/2+285,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+165,D.wy/2:rx=900:ry=900:ri=900  D.wx/2-21,83
+
+glyph T U+0054 w=473+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2-37,cap-D.wy/2  D.wx/2+510,cap-D.wy/2
+  stroke D  D.wx/2+241,cap  D.wx/2+241,0
+  fill D  D.wx/2+244-D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+244+D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+244+D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c  D.wx/2+244-D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c
+
+glyph U U+0055 w=423+D.wx lsb=SBs rsb=SBs
+  stroke D  D.wx/2+410,cap  D.wx/2+406,122:rx=900:ry=900:ri=900  D.wx/2+338,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+82,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+29,89:rx=900:ry=900:ri=900  D.wx/2+25,cap
+
+glyph V U+0056 w=596+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+555,678  D.wx/2+437,321  D.wx/2+338,92:rx=900:ry=900:ri=900  D.wx/2+289,72  D.wx/2+253,118:rx=900:ry=900:ri=900  D.wx/2+180,333:rx=900:ry=900:ri=900  D.wx/2+66,568:rx=900:ry=900:ri=900  D.wx/2+66,673
+
+glyph W U+0057 w=756+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+735,cap  D.wx/2+623,340:rx=900:ry=900:ri=900  D.wx/2+623,85  D.wx/2+576,67:rx=900:ry=900:ri=900  D.wx/2+532,81  D.wx/2+424,502  D.wx/2+393,533
+  stroke D  D.wx/2+36,cap  D.wx/2+143,147:rx=900:ry=900:ri=900  D.wx/2+167,79:rx=900:ry=900:ri=900  D.wx/2+196,64:rx=900:ry=900:ri=900  D.wx/2+239,83:rx=900:ry=900:ri=900  D.wx/2+327,299:rx=900:ry=900:ri=900  D.wx/2+327,511  D.wx/2+393,533
+  stroke D  D.wx/2+420,cap  D.wx/2+393,533
+  fill D  D.wx/2+393-D.wx*0.46,(533)-D.wx*0.46:c  D.wx/2+393+D.wx*0.46,(533)-D.wx*0.46:c  D.wx/2+393+D.wx*0.46,(533)+D.wx*0.46:c  D.wx/2+393-D.wx*0.46,(533)+D.wx*0.46:c
+
+glyph X U+0058 w=559+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+73,674  D.wx/2+252,387  D.wx/2+288,365
+  stroke D  D.wx/2+502,cap  D.wx/2+323,386  D.wx/2+288,365
+  stroke D  D.wx/2+288,365  D.wx/2+288,305  D.wx/2+322,285  D.wx/2+536,-43
+  stroke D  D.wx/2+288,305  D.wx/2+250,283  D.wx/2+24,-44
+  fill D  D.wx/2+288-D.wx*0.46,(365)-D.wx*0.46:c  D.wx/2+288+D.wx*0.46,(365)-D.wx*0.46:c  D.wx/2+288+D.wx*0.46,(365)+D.wx*0.46:c  D.wx/2+288-D.wx*0.46,(365)+D.wx*0.46:c
+  fill D  D.wx/2+288-D.wx*0.46,(305)-D.wx*0.46:c  D.wx/2+288+D.wx*0.46,(305)-D.wx*0.46:c  D.wx/2+288+D.wx*0.46,(305)+D.wx*0.46:c  D.wx/2+288-D.wx*0.46,(305)+D.wx*0.46:c
+
+glyph Y U+0059 w=524+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+489,677  D.wx/2+300,368  D.wx/2+273,354  D.wx/2+273,0
+  stroke D  D.wx/2+47,cap  D.wx/2+235,370  D.wx/2+270,354
+  fill D  D.wx/2+270-D.wx*0.46,(354)-D.wx*0.46:c  D.wx/2+270+D.wx*0.46,(354)-D.wx*0.46:c  D.wx/2+270+D.wx*0.46,(354)+D.wx*0.46:c  D.wx/2+270-D.wx*0.46,(354)+D.wx*0.46:c
+
+glyph Z U+005A w=491+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+480,cap-D.wy/2  D.wx/2-23,cap-D.wy/2
+  stroke D  D.wx/2+393,592  D.wx/2+393,516  D.wx/2+87,125  D.wx/2+68,39
+  stroke D  D.wx/2-15,D.wy/2  D.wx/2+521,D.wy/2
+  fill D  D.wx/2+399-D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+399+D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+399+D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c  D.wx/2+399-D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c
+  fill D  D.wx/2+68-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+68+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+68+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+68-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+
+glyph a U+0061 w=311+D.wx lsb=sbs rsb=sbs
+  closed D  D.wx/2+301,247  D.wx/2+141,247:rx=900:ry=900:ri=900  D.wx/2+54,221:rx=900:ry=900:ri=900  D.wx/2+11,161:rx=900:ry=900:ri=900  D.wx/2+11,113:rx=900:ry=900:ri=900  D.wx/2+25,D.wy/2  D.wx/2+242,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+303,74
+  stroke D  D.wx/2-14,415  D.wx/2+219,413:rx=900:ry=900:ri=900  D.wx/2+295,348:rx=900:ry=900:ri=900  D.wx/2+295,247
+  fill D  D.wx/2+301-D.wx*0.46,(247)-D.wx*0.46:c  D.wx/2+301+D.wx*0.46,(247)-D.wx*0.46:c  D.wx/2+301+D.wx*0.46,(247)+D.wx*0.46:c  D.wx/2+301-D.wx*0.46,(247)+D.wx*0.46:c
+
+glyph b U+0062 w=412+D.wx lsb=sbd rsb=sbs
+  stroke D  D.wx/2+59,709  D.wx/2+61,133  D.wx/2+85,90  D.wx/2+85,0
+  stroke D  D.wx/2+66,426  D.wx/2+207,483:rx=900:ry=900:ri=900  D.wx/2+303,483:rx=900:ry=900:ri=900  D.wx/2+395,416:rx=900:ry=900:ri=900  D.wx/2+399,311  D.wx/2+399,169:rx=900:ry=900:ri=900  D.wx/2+333,66:rx=900:ry=900:ri=900  D.wx/2+255,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+90,90
+  fill D  D.wx/2+66-D.wx*0.46,(426)-D.wx*0.46:c  D.wx/2+66+D.wx*0.46,(426)-D.wx*0.46:c  D.wx/2+66+D.wx*0.46,(426)+D.wx*0.46:c  D.wx/2+66-D.wx*0.46,(426)+D.wx*0.46:c
+  fill D  D.wx/2+90-D.wx*0.46,(90)-D.wx*0.46:c  D.wx/2+90+D.wx*0.46,(90)-D.wx*0.46:c  D.wx/2+90+D.wx*0.46,(90)+D.wx*0.46:c  D.wx/2+90-D.wx*0.46,(90)+D.wx*0.46:c
+
+glyph c U+0063 w=339+D.wx lsb=sbs rsb=sbr
+  stroke D  D.wx/2+348,xh-D.wy/2  D.wx/2+88,423:rx=900:ry=900:ri=900  D.wx/2+17,356:rx=900:ry=900:ri=900  D.wx/2+20,96:rx=900:ry=900:ri=900  D.wx/2+65,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+356,D.wy/2
+
+glyph d U+0064 w=387+D.wx lsb=sbs rsb=sbs
+  closed D  D.wx/2+362,408  D.wx/2+304,425  D.wx/2+239,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+64,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+13,341:rx=900:ry=900:ri=900  D.wx/2+15,138:rx=900:ry=900:ri=900  D.wx/2+79,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+194,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+361,95
+  stroke D  D.wx/2+371,701  D.wx/2+371,xh-D.wy/2  D.wx/2+362,408
+  fill D  D.wx/2+362-D.wx*0.46,(408)-D.wx*0.46:c  D.wx/2+362+D.wx*0.46,(408)-D.wx*0.46:c  D.wx/2+362+D.wx*0.46,(408)+D.wx*0.46:c  D.wx/2+362-D.wx*0.46,(408)+D.wx*0.46:c
+
+glyph e U+0065 w=380+D.wx lsb=sbs rsb=sbr
+  closed D  D.wx/2+16,249  D.wx/2+16,324  D.wx/2+44,379:rx=900:ry=900:ri=900  D.wx/2+87,423:rx=900:ry=900:ri=900  D.wx/2+292,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+337,392:rx=900:ry=900:ri=900  D.wx/2+365,338:rx=900:ry=900:ri=900  D.wx/2+365,260:rx=900:ry=900:ri=900  D.wx/2+359,243
+  stroke D  D.wx/2+11,249  D.wx/2+10,121:rx=900:ry=900:ri=900  D.wx/2+46,73:rx=900:ry=900:ri=900  D.wx/2+98,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+393,D.wy/2
+  fill D  D.wx/2+11-D.wx*0.46,(249)-D.wx*0.46:c  D.wx/2+11+D.wx*0.46,(249)-D.wx*0.46:c  D.wx/2+11+D.wx*0.46,(249)+D.wx*0.46:c  D.wx/2+11-D.wx*0.46,(249)+D.wx*0.46:c
+
+glyph f U+0066 w=274+D.wx lsb=sbd rsb=sbd
+  stroke D  D.wx/2+298,679  D.wx/2+127,602:rx=900:ry=900:ri=900  D.wx/2+118,554:rx=900:ry=900:ri=900  D.wx/2+121,0
+  stroke D  D.wx/2-30,xh-D.wy/2  D.wx/2+304,xh-D.wy/2
+  fill D  D.wx/2+113-D.wx*0.46,(xh-D.wy/2)-D.wx*0.46:c  D.wx/2+113+D.wx*0.46,(xh-D.wy/2)-D.wx*0.46:c  D.wx/2+113+D.wx*0.46,(xh-D.wy/2)+D.wx*0.46:c  D.wx/2+113-D.wx*0.46,(xh-D.wy/2)+D.wx*0.46:c
+
+glyph g U+0067 w=368+D.wx lsb=sbs rsb=sbs
+  stroke D  D.wx/2+363,xh  D.wx/2+363,162  D.wx/2+345,96  D.wx/2+346,-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+286,-113:rx=900:ry=900:ri=900  D.wx/2+209,desc+D.wy/2:rx=900:ry=900:ri=900  D.wx/2+16,-125
+  stroke D  D.wx/2+360,412  D.wx/2+294,412  D.wx/2+252,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+128,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+40,401:rx=900:ry=900:ri=900  D.wx/2+13,289:rx=900:ry=900:ri=900  D.wx/2+13,153:rx=900:ry=900:ri=900  D.wx/2+76,76:rx=900:ry=900:ri=900  D.wx/2+198,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+342,96
+  fill D  D.wx/2+360-D.wx*0.46,(405)-D.wx*0.46:c  D.wx/2+360+D.wx*0.46,(405)-D.wx*0.46:c  D.wx/2+360+D.wx*0.46,(405)+D.wx*0.46:c  D.wx/2+360-D.wx*0.46,(405)+D.wx*0.46:c
+  fill D  D.wx/2+342-D.wx*0.46,(96)-D.wx*0.46:c  D.wx/2+342+D.wx*0.46,(96)-D.wx*0.46:c  D.wx/2+342+D.wx*0.46,(96)+D.wx*0.46:c  D.wx/2+342-D.wx*0.46,(96)+D.wx*0.46:c
+
+glyph h U+0068 w=413+D.wx lsb=sbs rsb=sbd
+  stroke D  D.wx/2+29,716  D.wx/2+30,0
+  stroke D  D.wx/2+33,421  D.wx/2+196,480:rx=900:ry=900:ri=900  D.wx/2+275,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+325,421:rx=900:ry=900:ri=900  D.wx/2+365,321:rx=900:ry=900:ri=900  D.wx/2+365,0
+  fill D  D.wx/2+33-D.wx*0.46,(421)-D.wx*0.46:c  D.wx/2+33+D.wx*0.46,(421)-D.wx*0.46:c  D.wx/2+33+D.wx*0.46,(421)+D.wx*0.46:c  D.wx/2+33-D.wx*0.46,(421)+D.wx*0.46:c
+
+glyph i U+0069 w=67+D.wx lsb=sbs rsb=sbs
+  stroke D  D.wx/2+34,xh  D.wx/2+34,-30
+  fill D  D.wx/2+42-D.wx*0.52,(608)-D.wx*0.52  D.wx/2+42+D.wx*0.52,(608)-D.wx*0.52  D.wx/2+42+D.wx*0.52,(608)+D.wx*0.52  D.wx/2+42-D.wx*0.52,(608)+D.wx*0.52
+
+glyph j U+006A w=131+D.wx lsb=sbd rsb=sbs
+  stroke D  D.wx/2+116,xh  D.wx/2+115,-103:rx=900:ry=900:ri=900  D.wx/2+25,desc
+  fill D  D.wx/2+111-D.wx*0.5,(617)-D.wx*0.5  D.wx/2+111+D.wx*0.5,(617)-D.wx*0.5  D.wx/2+111+D.wx*0.5,(617)+D.wx*0.5  D.wx/2+111-D.wx*0.5,(617)+D.wx*0.5
+
+glyph k U+006B w=418+D.wx lsb=sbs rsb=sbd
+  stroke D  D.wx/2+29,asc  D.wx/2+30,0
+  stroke D  D.wx/2+378,518  D.wx/2+139,292  D.wx/2+124,258
+  stroke D  D.wx/2+124,257  D.wx/2+33,257
+  stroke D  D.wx/2+124,258  D.wx/2+141,217  D.wx/2+398,-30
+  fill D  D.wx/2+33-D.wx*0.46,(256)-D.wx*0.46:c  D.wx/2+33+D.wx*0.46,(256)-D.wx*0.46:c  D.wx/2+33+D.wx*0.46,(256)+D.wx*0.46:c  D.wx/2+33-D.wx*0.46,(256)+D.wx*0.46:c
+  fill D  D.wx/2+124-D.wx*0.46,(258)-D.wx*0.46:c  D.wx/2+124+D.wx*0.46,(258)-D.wx*0.46:c  D.wx/2+124+D.wx*0.46,(258)+D.wx*0.46:c  D.wx/2+124-D.wx*0.46,(258)+D.wx*0.46:c
+
+glyph l U+006C w=27+D.wx lsb=sbs rsb=sbs
+  stroke D  D.wx/2+7,asc  D.wx/2+7,0
+
+glyph m U+006D w=653+D.wx lsb=sbs rsb=sbs
+  stroke D  D.wx/2+17,xh  D.wx/2+17,0
+  stroke D  D.wx/2+22,410  D.wx/2+82,426  D.wx/2+125,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+259,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+332,379
+  stroke D  D.wx/2+332,379  D.wx/2+373,390  D.wx/2+432,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+569,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+623,426:rx=900:ry=900:ri=900  D.wx/2+647,327:rx=900:ry=900:ri=900  D.wx/2+647,0
+  stroke D  D.wx/2+331,379  D.wx/2+328,0
+  fill D  D.wx/2+22-D.wx*0.46,(410)-D.wx*0.46:c  D.wx/2+22+D.wx*0.46,(410)-D.wx*0.46:c  D.wx/2+22+D.wx*0.46,(410)+D.wx*0.46:c  D.wx/2+22-D.wx*0.46,(410)+D.wx*0.46:c
+  fill D  D.wx/2+332-D.wx*0.46,(379)-D.wx*0.46:c  D.wx/2+332+D.wx*0.46,(379)-D.wx*0.46:c  D.wx/2+332+D.wx*0.46,(379)+D.wx*0.46:c  D.wx/2+332-D.wx*0.46,(379)+D.wx*0.46:c
+
+glyph n U+006E w=377+D.wx lsb=sbd rsb=sbs
+  stroke D  D.wx/2+51,0  D.wx/2+51,357:rx=900:ry=900:ri=900  D.wx/2+77,401  D.wx/2+305,400:rx=900:ry=900:ri=900  D.wx/2+356,339:rx=900:ry=900:ri=900  D.wx/2+355,-36
+
+glyph o U+006F w=343+D.wx lsb=sbr rsb=sbs
+  closed D  D.wx/2+157,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+226,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+285,411:rx=900:ry=900:ri=900  D.wx/2+330,361:rx=900:ry=900:ri=900  D.wx/2+334,296  D.wx/2+334,192:rx=900:ry=900:ri=900  D.wx/2+307,105:rx=900:ry=900:ri=900  D.wx/2+267,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+139,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+64,74:rx=900:ry=900:ri=900  D.wx/2+22,131:rx=900:ry=900:ri=900  D.wx/2+1,205:rx=900:ry=900:ri=900  D.wx/2+1,291:rx=900:ry=900:ri=900  D.wx/2+35,381:rx=900:ry=900:ri=900  D.wx/2+82,425:rx=900:ry=900:ri=900
+
+glyph p U+0070 w=394+D.wx lsb=sbs rsb=sbs
+  closed D  D.wx/2+40,89  D.wx/2+40,377:rx=900:ry=900:ri=900  D.wx/2+57,414:rx=900:ry=900:ri=900  D.wx/2+205,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+321,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+380,353:rx=900:ry=900:ri=900  D.wx/2+379,147:rx=900:ry=900:ri=900  D.wx/2+336,70:rx=900:ry=900:ri=900  D.wx/2+222,D.wy/2:rx=900:ry=900:ri=900
+  stroke D  D.wx/2+44,89  D.wx/2+44,desc
+  fill D  D.wx/2+49-D.wx*0.46,(89)-D.wx*0.46:c  D.wx/2+49+D.wx*0.46,(89)-D.wx*0.46:c  D.wx/2+49+D.wx*0.46,(89)+D.wx*0.46:c  D.wx/2+49-D.wx*0.46,(89)+D.wx*0.46:c
+
+glyph q U+0071 w=368+D.wx lsb=sbs rsb=sbs
+  stroke D  D.wx/2+393,xh  D.wx/2+321,425  D.wx/2+321,394
+  stroke D  D.wx/2+321,394  D.wx/2+185,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+86,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+12,356:rx=900:ry=900:ri=900  D.wx/2+14,100:rx=900:ry=900:ri=900  D.wx/2+99,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+332,81
+  stroke D  D.wx/2+321,394  D.wx/2+338,355  D.wx/2+335,desc
+  fill D  D.wx/2+321-D.wx*0.46,(394)-D.wx*0.46:c  D.wx/2+321+D.wx*0.46,(394)-D.wx*0.46:c  D.wx/2+321+D.wx*0.46,(394)+D.wx*0.46:c  D.wx/2+321-D.wx*0.46,(394)+D.wx*0.46:c
+  fill D  D.wx/2+332-D.wx*0.46,(81)-D.wx*0.46:c  D.wx/2+332+D.wx*0.46,(81)-D.wx*0.46:c  D.wx/2+332+D.wx*0.46,(81)+D.wx*0.46:c  D.wx/2+332-D.wx*0.46,(81)+D.wx*0.46:c
+
+glyph r U+0072 w=267+D.wx lsb=sbs rsb=sbd
+  stroke D  D.wx/2+285,xh-D.wy/2  D.wx/2+169,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+17,397  D.wx/2+15,0
+
+glyph s U+0073 w=340+D.wx lsb=sbr rsb=sbr
+  stroke D  D.wx/2+361,xh-D.wy/2  D.wx/2+84,xh-D.wy/2  D.wx/2+56,388:rx=900:ry=900:ri=900  D.wx/2+56,329:rx=900:ry=900:ri=900  D.wx/2+84,293:rx=900:ry=900:ri=900  D.wx/2+263,226:rx=900:ry=900:ri=900  D.wx/2+311,196:rx=900:ry=900:ri=900  D.wx/2+311,130:rx=900:ry=900:ri=900  D.wx/2+286,70  D.wx/2-31,D.wy/2
+
+glyph t U+0074 w=258+D.wx lsb=sbd rsb=sbr
+  stroke D  D.wx/2+67,636  D.wx/2+68,199:rx=900:ry=900:ri=900  D.wx/2+94,83:rx=900:ry=900:ri=900  D.wx/2+120,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+288,D.wy/2
+  stroke D  D.wx/2+289,xh-D.wy/2  D.wx/2-36,xh-D.wy/2
+  fill D  D.wx/2+71-D.wx*0.46,(xh-D.wy/2)-D.wx*0.46:c  D.wx/2+71+D.wx*0.46,(xh-D.wy/2)-D.wx*0.46:c  D.wx/2+71+D.wx*0.46,(xh-D.wy/2)+D.wx*0.46:c  D.wx/2+71-D.wx*0.46,(xh-D.wy/2)+D.wx*0.46:c
+
+glyph u U+0075 w=329+D.wx lsb=sbs rsb=sbs
+  stroke D  D.wx/2+327,xh  D.wx/2+327,90:rx=900:ry=900:ri=900  D.wx/2+304,65:rx=900:ry=900:ri=900  D.wx/2+75,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+13,89:rx=900:ry=900:ri=900  D.wx/2+13,xh
+
+glyph v U+0076 w=451+D.wx lsb=sbd rsb=sbd
+  stroke D  D.wx/2+22,xh  D.wx/2+190,83:rx=900:ry=900:ri=900  D.wx/2+226,64:rx=900:ry=900:ri=900  D.wx/2+268,86:rx=900:ry=900:ri=900  D.wx/2+413,xh
+
+glyph w U+0077 w=648+D.wx lsb=sbd rsb=sbd
+  stroke D  D.wx/2+15,xh  D.wx/2+76,353:rx=900:ry=900:ri=900  D.wx/2+128,123:rx=900:ry=900:ri=900  D.wx/2+168,97  D.wx/2+209,118:rx=900:ry=900:ri=900  D.wx/2+285,385:rx=900:ry=900:ri=900  D.wx/2+316,402:rx=900:ry=900:ri=900  D.wx/2+359,379:rx=900:ry=900:ri=900  D.wx/2+430,111:rx=900:ry=900:ri=900  D.wx/2+463,94:rx=900:ry=900:ri=900  D.wx/2+494,105:rx=900:ry=900:ri=900  D.wx/2+607,xh
+
+glyph x U+0078 w=462+D.wx lsb=sbd rsb=sbd
+  stroke D  D.wx/2+23,xh  D.wx/2+185,298  D.wx/2+220,269
+  stroke D  D.wx/2+421,xh  D.wx/2+255,292  D.wx/2+220,269
+  stroke D  D.wx/2+220,269  D.wx/2+220,230
+  stroke D  D.wx/2+220,230  D.wx/2+186,203  D.wx/2+35,0
+  stroke D  D.wx/2+220,230  D.wx/2+321,131:rx=900:ry=900:ri=900  D.wx/2+407,0
+  fill D  D.wx/2+220-D.wx*0.46,(269)-D.wx*0.46:c  D.wx/2+220+D.wx*0.46,(269)-D.wx*0.46:c  D.wx/2+220+D.wx*0.46,(269)+D.wx*0.46:c  D.wx/2+220-D.wx*0.46,(269)+D.wx*0.46:c
+  fill D  D.wx/2+220-D.wx*0.46,(230)-D.wx*0.46:c  D.wx/2+220+D.wx*0.46,(230)-D.wx*0.46:c  D.wx/2+220+D.wx*0.46,(230)+D.wx*0.46:c  D.wx/2+220-D.wx*0.46,(230)+D.wx*0.46:c
+
+glyph y U+0079 w=457+D.wx lsb=sbd rsb=sbd
+  stroke D  D.wx/2+430,xh  D.wx/2+268,105  D.wx/2+227,83
+  stroke D  D.wx/2+33,xh  D.wx/2+191,98  D.wx/2+224,83  D.wx/2+224,-9:rx=900:ry=900:ri=900  D.wx/2+186,-107:rx=900:ry=900:ri=900  D.wx/2+109,desc
+  fill D  D.wx/2+227-D.wx*0.46,(83)-D.wx*0.46:c  D.wx/2+227+D.wx*0.46,(83)-D.wx*0.46:c  D.wx/2+227+D.wx*0.46,(83)+D.wx*0.46:c  D.wx/2+227-D.wx*0.46,(83)+D.wx*0.46:c
+
+glyph z U+007A w=369+D.wx lsb=sbr rsb=sbd
+  stroke D  D.wx/2-36,481  D.wx/2+322,480  D.wx/2+305,404:rx=900:ry=900:ri=900  D.wx/2+53,109  D.wx/2+53,37
+  stroke D  D.wx/2+406,D.wy/2  D.wx/2-26,D.wy/2
+  fill D  D.wx/2+46-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+46+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+46+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+46-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+
+glyph uni0414 U+0414 w=574+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+456,52  D.wx/2+456,cap-D.wy/2  D.wx/2+145,cap-D.wy/2  D.wx/2+136,359  D.wx/2+136,44
+  stroke D  D.wx/2+552,-148  D.wx/2+552,D.wy/2  D.wx/2+14,D.wy/2  D.wx/2+14,-140
+  fill D  D.wx/2+462-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+462+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+462+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+462-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+  fill D  D.wx/2+95-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+95+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+95+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+95-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+
+glyph uni0416 U+0416 w=895+D.wx lsb=SBd rsb=SBd
+  stroke D  D.wx/2+62,689  D.wx/2+281,435  D.wx/2+297,369
+  stroke D  D.wx/2+930,cap  D.wx/2+668,398  D.wx/2+653,344
+  stroke D  D.wx/2+477,663  D.wx/2+477,-32
+  stroke D  D.wx/2+297,369  D.wx/2+26,0
+  stroke D  D.wx/2+297,369  D.wx/2+345,358  D.wx/2+395,291  D.wx/2+463,288  D.wx/2+540,288  D.wx/2+595,340  D.wx/2+653,340
+  stroke D  D.wx/2+653,344  D.wx/2+855,1  D.wx/2+894,-60
+  fill D  D.wx/2+297-D.wx*0.46,(369)-D.wx*0.46:c  D.wx/2+297+D.wx*0.46,(369)-D.wx*0.46:c  D.wx/2+297+D.wx*0.46,(369)+D.wx*0.46:c  D.wx/2+297-D.wx*0.46,(369)+D.wx*0.46:c
+  fill D  D.wx/2+653-D.wx*0.46,(344)-D.wx*0.46:c  D.wx/2+653+D.wx*0.46,(344)-D.wx*0.46:c  D.wx/2+653+D.wx*0.46,(344)+D.wx*0.46:c  D.wx/2+653-D.wx*0.46,(344)+D.wx*0.46:c
+  fill D  D.wx/2+463-D.wx*0.46,(279)-D.wx*0.46:c  D.wx/2+463+D.wx*0.46,(279)-D.wx*0.46:c  D.wx/2+463+D.wx*0.46,(279)+D.wx*0.46:c  D.wx/2+463-D.wx*0.46,(279)+D.wx*0.46:c
+
+glyph uni0417 U+0417 w=409+D.wx lsb=SBr rsb=SBs
+  stroke D  D.wx/2+11,cap-D.wy/2  D.wx/2+344,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+393,516:rx=900:ry=900:ri=900  D.wx/2+393,446:rx=900:ry=900:ri=900  D.wx/2+378,392  D.wx/2+327,364  D.wx/2+312,333
+  stroke D  D.wx/2+92,336  D.wx/2+312,336
+  stroke D  D.wx/2+312,333  D.wx/2+329,298  D.wx/2+378,250:rx=900:ry=900:ri=900  D.wx/2+398,202:rx=900:ry=900:ri=900  D.wx/2+398,115:rx=900:ry=900:ri=900  D.wx/2+359,D.wy/2  D.wx/2-22,64
+  fill D  D.wx/2+312-D.wx*0.46,(333)-D.wx*0.46:c  D.wx/2+312+D.wx*0.46,(333)-D.wx*0.46:c  D.wx/2+312+D.wx*0.46,(333)+D.wx*0.46:c  D.wx/2+312-D.wx*0.46,(333)+D.wx*0.46:c
+
+glyph uni041B U+041B w=541+D.wx lsb=SBd rsb=SBs
+  stroke D  D.wx/2+165,cap-D.wy/2  D.wx/2+498,cap-D.wy/2  D.wx/2+498,-40
+  stroke D  D.wx/2+208,603  D.wx/2+208,315:rx=900:ry=900:ri=900  D.wx/2+176,175:rx=900:ry=900:ri=900  D.wx/2+136,101:rx=900:ry=900:ri=900  D.wx/2-34,D.wy/2
+  fill D  D.wx/2+212-D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+212+D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+212+D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c  D.wx/2+212-D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c
+
+glyph uni0424 U+0424 w=537+D.wx lsb=SBr rsb=SBr
+  stroke D  D.wx/2+270,512  D.wx/2+158,512:rx=900:ry=900:ri=900  D.wx/2+61,463:rx=900:ry=900:ri=900  D.wx/2+7,378:rx=900:ry=900:ri=900  D.wx/2+7,283:rx=900:ry=900:ri=900  D.wx/2+27,202:rx=900:ry=900:ri=900  D.wx/2+90,146:rx=900:ry=900:ri=900  D.wx/2+165,112:rx=900:ry=900:ri=900  D.wx/2+281,112
+  stroke D  D.wx/2+270,511  D.wx/2+381,511:rx=900:ry=900:ri=900  D.wx/2+480,462:rx=900:ry=900:ri=900  D.wx/2+527,400:rx=900:ry=900:ri=900  D.wx/2+527,228:rx=900:ry=900:ri=900  D.wx/2+491,183:rx=900:ry=900:ri=900  D.wx/2+381,116:rx=900:ry=900:ri=900  D.wx/2+281,116
+  stroke D  D.wx/2+275,515  D.wx/2+275,0
+  fill D  D.wx/2+270-D.wx*0.46,(515)-D.wx*0.46:c  D.wx/2+270+D.wx*0.46,(515)-D.wx*0.46:c  D.wx/2+270+D.wx*0.46,(515)+D.wx*0.46:c  D.wx/2+270-D.wx*0.46,(515)+D.wx*0.46:c
+  fill D  D.wx/2+281-D.wx*0.46,(108)-D.wx*0.46:c  D.wx/2+281+D.wx*0.46,(108)-D.wx*0.46:c  D.wx/2+281+D.wx*0.46,(108)+D.wx*0.46:c  D.wx/2+281-D.wx*0.46,(108)+D.wx*0.46:c
+
+glyph uni042F U+042F w=476+D.wx lsb=SBd rsb=SBr
+  stroke D  D.wx/2+495,cap-D.wy/2  D.wx/2+146,cap-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+108,540:rx=900:ry=900:ri=900  D.wx/2+85,454:rx=900:ry=900:ri=900  D.wx/2+85,371:rx=900:ry=900:ri=900  D.wx/2+130,329  D.wx/2+211,295  D.wx/2+429,295
+  stroke D  D.wx/2+427,609  D.wx/2+427,0
+  stroke D  D.wx/2+205,297  D.wx/2+205,235  D.wx/2+25,-41
+  fill D  D.wx/2+426-D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+426+D.wx*0.46,(cap-D.wy/2)-D.wx*0.46:c  D.wx/2+426+D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c  D.wx/2+426-D.wx*0.46,(cap-D.wy/2)+D.wx*0.46:c
+  fill D  D.wx/2+211-D.wx*0.46,(297)-D.wx*0.46:c  D.wx/2+211+D.wx*0.46,(297)-D.wx*0.46:c  D.wx/2+211+D.wx*0.46,(297)+D.wx*0.46:c  D.wx/2+211-D.wx*0.46,(297)+D.wx*0.46:c
+  fill D  D.wx/2+429-D.wx*0.46,(293)-D.wx*0.46:c  D.wx/2+429+D.wx*0.46,(293)-D.wx*0.46:c  D.wx/2+429+D.wx*0.46,(293)+D.wx*0.46:c  D.wx/2+429-D.wx*0.46,(293)+D.wx*0.46:c
+
+glyph uni0434 U+0434 w=469+D.wx lsb=sbd rsb=sbd
+  stroke D  D.wx/2+84,46  D.wx/2+141,236:rx=900:ry=900:ri=900  D.wx/2+141,xh-D.wy/2  D.wx/2+387,xh-D.wy/2  D.wx/2+387,35
+  stroke D  D.wx/2+7,-141  D.wx/2+7,D.wy/2  D.wx/2+459,D.wy/2  D.wx/2+502,0
+  fill D  D.wx/2+84-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+84+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+84+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+84-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+  fill D  D.wx/2+396-D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+396+D.wx*0.46,(D.wy/2)-D.wx*0.46:c  D.wx/2+396+D.wx*0.46,(D.wy/2)+D.wx*0.46:c  D.wx/2+396-D.wx*0.46,(D.wy/2)+D.wx*0.46:c
+
+glyph uni0436 U+0436 w=752+D.wx lsb=sbd rsb=sbd
+  stroke D  D.wx/2+670,554  D.wx/2+518,359  D.wx/2+505,302
+  stroke D  D.wx/2+11,527  D.wx/2+143,417  D.wx/2+210,351  D.wx/2+210,300
+  stroke D  D.wx/2+366,526  D.wx/2+367,0
+  stroke D  D.wx/2+505,302  D.wx/2+368,252  D.wx/2+215,300
+  stroke D  D.wx/2+505,302  D.wx/2+667,87  D.wx/2+741,0
+  stroke D  D.wx/2+215,300  D.wx/2+26,0
+  fill D  D.wx/2+505-D.wx*0.46,(302)-D.wx*0.46:c  D.wx/2+505+D.wx*0.46,(302)-D.wx*0.46:c  D.wx/2+505+D.wx*0.46,(302)+D.wx*0.46:c  D.wx/2+505-D.wx*0.46,(302)+D.wx*0.46:c
+  fill D  D.wx/2+215-D.wx*0.46,(300)-D.wx*0.46:c  D.wx/2+215+D.wx*0.46,(300)-D.wx*0.46:c  D.wx/2+215+D.wx*0.46,(300)+D.wx*0.46:c  D.wx/2+215-D.wx*0.46,(300)+D.wx*0.46:c
+  fill D  D.wx/2+368-D.wx*0.46,(252)-D.wx*0.46:c  D.wx/2+368+D.wx*0.46,(252)-D.wx*0.46:c  D.wx/2+368+D.wx*0.46,(252)+D.wx*0.46:c  D.wx/2+368-D.wx*0.46,(252)+D.wx*0.46:c
+
+glyph uni0437 U+0437 w=311+D.wx lsb=sbr rsb=sbs
+  stroke D  D.wx/2+12,xh-D.wy/2  D.wx/2+272,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+297,403:rx=900:ry=900:ri=900  D.wx/2+296,314  D.wx/2+249,255
+  stroke D  D.wx/2+249,254  D.wx/2+95,254
+  stroke D  D.wx/2+249,255  D.wx/2+298,202  D.wx/2+299,96:rx=900:ry=900:ri=900  D.wx/2+263,D.wy/2:rx=900:ry=900:ri=900  D.wx/2-14,D.wy/2
+  fill D  D.wx/2+249-D.wx*0.46,(255)-D.wx*0.46:c  D.wx/2+249+D.wx*0.46,(255)-D.wx*0.46:c  D.wx/2+249+D.wx*0.46,(255)+D.wx*0.46:c  D.wx/2+249-D.wx*0.46,(255)+D.wx*0.46:c
+
+glyph uni043B U+043B w=410+D.wx lsb=sbd rsb=sbs
+  stroke D  D.wx/2+406,0  D.wx/2+406,xh-D.wy/2  D.wx/2+165,xh-D.wy/2  D.wx/2+165,215:rx=900:ry=900:ri=900  D.wx/2+141,124:rx=900:ry=900:ri=900  D.wx/2+103,65:rx=900:ry=900:ri=900  D.wx/2-29,-D.wy/2
+
+glyph uni0444 U+0444 w=542+D.wx lsb=sbs rsb=sbs
+  stroke D  D.wx/2+268,640  D.wx/2+273,desc
+  stroke D  D.wx/2+268,410  D.wx/2+402,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+483,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+532,366:rx=900:ry=900:ri=900  D.wx/2+530,107:rx=900:ry=900:ri=900  D.wx/2+477,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+417,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+277,81
+  stroke D  D.wx/2+268,424  D.wx/2+51,xh-D.wy/2:rx=900:ry=900:ri=900  D.wx/2+10,371:rx=900:ry=900:ri=900  D.wx/2+12,105:rx=900:ry=900:ri=900  D.wx/2+61,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+145,D.wy/2:rx=900:ry=900:ri=900  D.wx/2+277,81
+  fill D  D.wx/2+268-D.wx*0.46,(410)-D.wx*0.46:c  D.wx/2+268+D.wx*0.46,(410)-D.wx*0.46:c  D.wx/2+268+D.wx*0.46,(410)+D.wx*0.46:c  D.wx/2+268-D.wx*0.46,(410)+D.wx*0.46:c
+  fill D  D.wx/2+277-D.wx*0.46,(81)-D.wx*0.46:c  D.wx/2+277+D.wx*0.46,(81)-D.wx*0.46:c  D.wx/2+277+D.wx*0.46,(81)+D.wx*0.46:c  D.wx/2+277-D.wx*0.46,(81)+D.wx*0.46:c
+
+glyph uni044F U+044F w=401+D.wx lsb=sbd rsb=sbs
+  stroke D  D.wx/2+198,252  D.wx/2+108,297:rx=900:ry=900:ri=900  D.wx/2+86,374:rx=900:ry=900:ri=900  D.wx/2+112,xh-D.wy/2  D.wx/2+386,xh-D.wy/2  D.wx/2+387,0
+  stroke D  D.wx/2+388,255  D.wx/2+198,255
+  stroke D  D.wx/2+193,252  D.wx/2+193,190  D.wx/2+24,-29
+  fill D  D.wx/2+388-D.wx*0.46,(258)-D.wx*0.46:c  D.wx/2+388+D.wx*0.46,(258)-D.wx*0.46:c  D.wx/2+388+D.wx*0.46,(258)+D.wx*0.46:c  D.wx/2+388-D.wx*0.46,(258)+D.wx*0.46:c
+  fill D  D.wx/2+198-D.wx*0.46,(252)-D.wx*0.46:c  D.wx/2+198+D.wx*0.46,(252)-D.wx*0.46:c  D.wx/2+198+D.wx*0.46,(252)+D.wx*0.46:c  D.wx/2+198-D.wx*0.46,(252)+D.wx*0.46:c

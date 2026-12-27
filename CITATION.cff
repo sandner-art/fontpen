@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use fontpen, please cite it as below."
+title: "fontpen: skeleton + pen font engine and game-font toolchain"
+authors:
+  - name: "sandner-art"
+version: "0.8.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/sandner-art/fontpen"
+keywords:
+  - fonts
+  - typography
+  - OpenType
+  - Unity
+  - kerning
+abstract: >-
+  Glyphs written as centerline skeletons plus a pen; tools that extend existing
+  OFL fonts (Cyrillic, Vietnamese, CJK companions), write kerning for Unity and
+  check fonts the way Unity's FreeType-based text renders them.

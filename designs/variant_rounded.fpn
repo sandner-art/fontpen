@@ -1,0 +1,5 @@
+# Rounded variant: same skeletons, softer pen. Only these lines differ.
+include squarish_sans.fpn
+pen O  wx=sv+3     wy=sh+3     rx=(61+0.79*wx)*1.6  ry=(58+0.77*wy)*1.6  ri=0.45*sv  k=0.58
+pen o  wx=sv*0.975 wy=sh*0.93  rx=(67+0.72*wx)*1.6  ry=(63+0.72*wy)*1.6  ri=0.45*sv  k=0.58
+derive jx=(77+0.17*sv)*1.5 jy=(64+0.34*sv)*1.5

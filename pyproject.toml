@@ -1,0 +1,30 @@
+[project]
+name = "fontpen"
+version = "0.8.0"
+description = "Skeleton + pen font engine and game-font toolchain: draw glyphs as centerlines, extend existing OFL fonts (Cyrillic, Vietnamese, CJK companions), kerning and checks for Unity."
+readme = "README.md"
+authors = [{ name = "sandner-art" }]
+requires-python = ">=3.10"
+dependencies = [
+    "fonttools>=4.50",
+    "skia-pathops",
+    "uharfbuzz",
+    "freetype-py",
+    "fontmake",
+    "ufoLib2",
+    "numpy",
+    "scipy",
+    "scikit-image",
+    "pillow",
+    "opentype-sanitizer",
+]
+
+[project.optional-dependencies]
+trace = ["skan"]          # tools/trace_skeleton.py
+sheets = ["pypdfium2"]    # tools/sheet_import.py (PDF scans)
+
+[project.urls]
+Homepage = "https://github.com/sandner-art/fontpen"
+
+[tool.setuptools]
+packages = ["fontpen"]

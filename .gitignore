@@ -1,0 +1,8 @@
+# build output and downloaded source fonts (rebuild with tools/rebuild_all.sh)
+out/
+sources/
+build/
+*.ufo/
+__pycache__/
+*.pyc
+.DS_Store

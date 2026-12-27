@@ -1,0 +1,329 @@
+# Squarish Sans — Cyrillic (Russian, Ukrainian, Belarusian)
+# Builds on the Latin design: same masters, pens, joints and spacing classes.
+# Letters that look like Latin are twins (base=...), stored as components.
+
+include squarish_sans.fpn
+
+derive dd=125+0.12*sv cdot=cap+73-0.05*sv ldot=xh+96-0.135*sv cbrv=cap+52 lbrv=xh+77-0.1*sv
+
+# Д/д: left edge of the upper part as a fraction of the letter width.
+# 0.20 = original (wide top), 0.26 = in-between (default), 0.32 = narrow top.
+param dtop=0.26
+
+# ---------------------------------------------------------------- marks
+part dier cx by
+  # two square dots centred on cx, bottom at by
+  let dw=23+0.62*sv dh=47+0.49*sv ds=158+0.22*sv
+  fill S  cx-ds/2-dw/2,by  cx-ds/2+dw/2,by  cx-ds/2+dw/2,by+dh  cx-ds/2-dw/2,by+dh
+  fill S  cx+ds/2-dw/2,by  cx+ds/2+dw/2,by  cx+ds/2+dw/2,by+dh  cx+ds/2-dw/2,by+dh
+
+part breve cx by
+  # round cup, bottom at by
+  let bw=171+0.8*sv bh=88+0.4*sv bt=13+0.5*sv bb=11+0.49*sv
+  stroke S  wx=bt wy=bb k=0.552  cx-bw/2+bt/2,by+bh  cx-bw/2+bt/2,by+bb/2:rx=bw:ry=bh  cx+bw/2-bt/2,by+bb/2:rx=bw:ry=bh  cx+bw/2-bt/2,by+bh
+
+# ---------------------------------------------------------------- shared parts
+part idiag h T
+  # И diagonal: bottom-left corner to top-right corner of the W x h box; the mirror
+  # of N: ends cut level with the baseline and top, clipped to the stems' outer edges
+  let o=0.238*sv-5.8 hw=0.55*T+3 xa=o xb=W-o s=(xb-xa)/h
+  fill S  W,h  W-xa-hw,h  0,(hw-o)/s  0,0  W-xb+hw,0  W,(xb-hw)/s
+
+part karms x0 sx ky h c ta lb L
+  # К-type arms from a stem centred at x0: horizontal waist at ky, corner at
+  # x0+sx*c, upper arm to (ta,h), lower leg to (lb,0)
+  stroke L  wx=sv*0.95 cap1=h  x0,ky  x0+sx*c,ky:rx=10:ry=10  ta,h
+  stroke L  wx=sv*0.99 cap1=h  x0,ky  x0+sx*c,ky:rx=10:ry=10  lb,0
+
+part softbowl x0 ym L R
+  # Ь-type bowl from a stem at x0, top at ym, right edge at W
+  stroke R  x0,ym  W-wx/2,ym:r1.1  W-wx/2,wy/2-3:r1.1  x0,wy/2-3
+
+part yabowl x0 top yb R
+  # Я-type bowl to the left of a stem at x0, top outer edge at top, bottom bar at yb
+  stroke R  x0,top-wy/2  wx/2,top-wy/2:r1.07  wx/2,yb:r1.07  x0,yb
+
+# ================================================================ UPPERCASE
+glyph A-cy U+0410 base=A
+glyph Ve-cy U+0412 base=B
+glyph Ie-cy U+0415 base=E
+glyph Ka-cy U+041A base=K
+glyph Em-cy U+041C base=M
+glyph En-cy U+041D base=H
+glyph O-cy U+041E base=O
+glyph Er-cy U+0420 base=P
+glyph Es-cy U+0421 base=C
+glyph Te-cy U+0422 base=T
+glyph Ha-cy U+0425 base=X
+glyph I-ukr U+0406 base=I
+
+glyph Be-cy U+0411 w=335+0.87*sv lsb=SBs rsb=SBr
+  stroke S  W-12,cap-wy/2  wx/2,cap-wy/2:s  wx/2,0
+  use softbowl x0=S.wx/2 ym=345*cy L=S R=O
+
+glyph Ge-cy U+0413 w=268+0.48*sv lsb=SBs rsb=SBa+8
+  stroke S  W,cap-wy/2  wx/2,cap-wy/2:s  wx/2,0
+
+glyph Geup-cy U+0490 w=268+0.48*sv lsb=SBs rsb=SBa+8
+  stroke S  W-wx/2,cap+145  W-wx/2,cap-wy/2:s  wx/2,cap-wy/2:s  wx/2,0
+
+glyph De-cy U+0414 w=430+0.85*sv lsb=25-0.1*sv rsb=25-0.1*sv
+  let xl=dtop*W
+  stroke S  W-wx/2,-dd  W-wx/2,cap-wy/2:s  xl,cap-wy/2:s  xl,wy/2
+  stroke S  wx/2,-dd  wx/2,wy/2:s  W-wx/2,wy/2
+
+glyph Io-cy U+0401 base=E
+  use dier cx=W/2+5 by=cdot
+
+glyph Zhe-cy U+0416 w=520+1.4*sv lsb=SBd rsb=SBd
+  let A=(W-S.wx)/2 c=S.wx/2+0.42*A
+  stroke S  W/2,0  W/2,cap
+  use karms x0=W/2 sx=1 ky=322*cy h=cap c=c ta=W-(29.5+0.446*sv) lb=W-(2+0.515*sv) L=S
+  use karms x0=W/2 sx=-1 ky=322*cy h=cap c=c ta=29.5+0.446*sv lb=2+0.515*sv L=S
+
+glyph Ze-cy U+0417 w=300+0.75*sv lsb=SBa+12 rsb=SBr
+  let ym=322*cy xu=W-12
+  stroke O  3,cap+2-wy/2  xu-wx/2,cap+2-wy/2:r1.05  xu-wx/2,ym:r1.05  0.18*W,ym
+  stroke O  0.18*W,ym  W-wx/2,ym:r1.08  W-wx/2,wy/2-3:r1.08  0,wy/2-3
+
+glyph Ii-cy U+0418 w=370+0.813*sv lsb=SBs rsb=SBs
+  stroke S  wx=sv*0.92  wx/2,0  wx/2,cap
+  stroke S  wx=sv*0.92  W-wx/2,0  W-wx/2,cap
+  use idiag h=cap T=S.wy
+
+glyph Iishort-cy U+0419 base=Ii-cy
+  use breve cx=W/2 by=cbrv
+
+glyph El-cy U+041B w=302+1.55*sv lsb=SBa+4 rsb=SBs
+  let xl=0.55*sv+S.wx/2
+  stroke S  W-wx/2,0  W-wx/2,cap-wy/2:s  xl,cap-wy/2:s  xl,wy/2:rx=O.rx*0.6:ry=O.ry*0.6  0,wy/2
+
+glyph Pe-cy U+041F w=369+0.785*sv lsb=SBs rsb=SBs
+  stroke S  wx/2,0  wx/2,cap-wy/2:s  W-wx/2,cap-wy/2:s  W-wx/2,0
+
+glyph U-cy U+0423 w=360+0.8*sv lsb=SBs rsb=SBs
+  stroke O  W-wx/2,cap  W-wx/2,wy/2  0.1*W,wy/2
+  use shoulder ex=W-O.wx ey=235*cy sx=-1 sy=-1 ys=235*cy+O.wy+30 fx=O.wx/2 fy=cap R=O
+
+glyph Ushort-cy U+040E base=U-cy
+  use breve cx=W/2 by=cbrv
+
+glyph Ef-cy U+0424 w=540+0.9*sv lsb=SBr rsb=SBr
+  stroke S  W/2,0  W/2,cap
+  closed O  wx/2,95*cy+wy/2  W-wx/2,95*cy+wy/2:r0.85  W-wx/2,545*cy-wy/2:r0.85  wx/2,545*cy-wy/2:r0.85
+
+glyph Tse-cy U+0426 w=350+1.75*sv lsb=SBs rsb=SBa+6
+  stroke S  wx/2,cap  wx/2,wy/2:s  W-wx/2,wy/2:s  W-wx/2,-dd
+  stroke S  W-1.5*S.wx,0  W-1.5*S.wx,cap
+
+glyph Che-cy U+0427 w=350+0.8*sv lsb=SBs rsb=SBs
+  stroke S  W-wx/2,0  W-wx/2,cap
+  use shoulder ex=W-S.wx ey=250*cy sx=-1 sy=-1 ys=250*cy+O.wy+30 fx=O.wx/2 fy=cap R=O
+
+glyph Sha-cy U+0428 w=560+1.25*sv lsb=SBs rsb=SBs
+  stroke S  wx/2,cap  wx/2,wy/2:s  W-wx/2,wy/2:s  W-wx/2,cap
+  stroke S  W/2,0  W/2,cap
+
+glyph Shcha-cy U+0429 w=600+1.85*sv lsb=SBs rsb=SBa+6
+  let xr=W-1.5*S.wx
+  stroke S  wx/2,cap  wx/2,wy/2:s  W-wx/2,wy/2:s  W-wx/2,-dd
+  stroke S  xr,0  xr,cap
+  stroke S  (S.wx/2+xr)/2,0  (S.wx/2+xr)/2,cap
+
+glyph Hard-cy U+042A w=380+0.9*sv lsb=SBa+4 rsb=SBr
+  let xs=0.22*W+S.wx/2
+  stroke S  0,cap-wy/2  xs,cap-wy/2:s  xs,0
+  use softbowl x0=xs ym=345*cy L=S R=O
+
+glyph Yeru-cy U+042B w=490+1.5*sv lsb=SBs rsb=SBs
+  let xb=0.7*W
+  stroke S  wx/2,0  wx/2,cap
+  stroke S  W-wx/2,0  W-wx/2,cap
+  stroke O  S.wx/2,345*cy  xb-wx/2,345*cy:r1.1  xb-wx/2,wy/2-3:r1.1  S.wx/2,wy/2-3
+
+glyph Soft-cy U+042C w=330+0.85*sv lsb=SBs rsb=SBr
+  stroke S  wx/2,0  wx/2,cap
+  use softbowl x0=S.wx/2 ym=345*cy L=S R=O
+
+glyph Ereversed-cy U+042D w=309+0.491*sv lsb=31-0.128*sv rsb=SBr
+  stroke O  0,cap-wy/2  W-wx/2,cap-wy/2  W-wx/2,wy/2  0,wy/2
+  stroke S  0.32*W,322*cy  W-O.wx/2,322*cy
+
+glyph Ie-ukr U+0404 base=C
+  stroke S  O.wx/2,322*cy  0.68*W,322*cy
+
+glyph Yu-cy U+042E w=310+2.25*sv lsb=SBs rsb=SBr
+  let xo=S.wx+30+0.4*sv
+  stroke S  wx/2,0  wx/2,cap
+  stroke S  S.wx/2,322*cy  xo+O.wx/2,322*cy
+  closed O  xo+wx/2,-os+wy/2  W-wx/2,-os+wy/2:r0.9  W-wx/2,cap+os-wy/2:r0.9  xo+wx/2,cap+os-wy/2:r0.9
+
+glyph Ya-cy U+042F w=351+0.88*sv lsb=SBd+6 rsb=SBs
+  let yb=(300-0.09*sv)*cy
+  stroke S  W-wx/2,0  W-wx/2,cap
+  use yabowl x0=W-S.wx/2 top=cap+2 yb=yb R=O
+  stroke S  wx=sv*0.95 cap0=h cap1=h  0.39*W,yb  0.5*sv,0
+
+glyph Yi-ukr U+0407 base=I
+  use dier cx=W/2 by=cdot
+
+# ================================================================ lowercase
+glyph a-cy U+0430 base=a
+glyph ie-cy U+0435 base=e
+glyph o-cy U+043E base=o
+glyph er-cy U+0440 base=p
+glyph es-cy U+0441 base=c
+glyph u-cy U+0443 base=y
+glyph ha-cy U+0445 base=x
+glyph i-ukr U+0456 base=i
+
+glyph be-cy U+0431 w=288+0.745*sv lsb=sbr rsb=sbr
+  closed o  wx/2,-os+wy/2  W-wx/2,-os+wy/2  W-wx/2,xh+os-wy/2  wx/2,xh+os-wy/2
+  stroke o  W-8,asc-wy/2  wx/2,asc-wy/2  wx/2,xh*0.5
+
+glyph ve-cy U+0432 w=300+0.8*sv lsb=sbs rsb=sbr
+  let ym=255*xy xu=W-12
+  stroke s  wx/2,0  wx/2,xh
+  stroke o  s.wx/2,xh-wy/2  xu-wx/2,xh-wy/2:r0.8  xu-wx/2,ym:r0.8  s.wx/2,ym
+  stroke o  s.wx/2,ym  W-wx/2,ym:r0.85  W-wx/2,wy/2-2:r0.85  s.wx/2,wy/2-2
+
+glyph ge-cy U+0433 w=230+0.45*sv lsb=sbs rsb=sba+5
+  stroke s  W,xh-wy/2  wx/2,xh-wy/2:s  wx/2,0
+
+glyph geup-cy U+0491 w=230+0.45*sv lsb=sbs rsb=sba+5
+  stroke s  W-wx/2,xh+130  W-wx/2,xh-wy/2:s  wx/2,xh-wy/2:s  wx/2,0
+
+glyph de-cy U+0434 w=380+0.8*sv lsb=sbd+10 rsb=sbd+10
+  let xl=dtop*W
+  stroke s  W-wx/2,-dd  W-wx/2,xh-wy/2:s  xl,xh-wy/2:s  xl,wy/2
+  stroke s  wx/2,-dd  wx/2,wy/2:s  W-wx/2,wy/2
+
+glyph io-cy U+0451 base=e
+  use dier cx=W/2 by=ldot
+
+glyph zhe-cy U+0436 w=470+1.3*sv lsb=sbd rsb=sbd
+  let A=(W-s.wx)/2 c=s.wx/2+0.42*A
+  stroke s  W/2,0  W/2,xh
+  use karms x0=W/2 sx=1 ky=246*xy h=xh c=c ta=W-(24+0.42*sv) lb=W-(2.5+0.48*sv) L=s
+  use karms x0=W/2 sx=-1 ky=246*xy h=xh c=c ta=24+0.42*sv lb=2.5+0.48*sv L=s
+
+glyph ze-cy U+0437 w=255+0.7*sv lsb=sba+12 rsb=sbr
+  let ym=250*xy xu=W-10
+  stroke o  3,xh-wy/2  xu-wx/2,xh-wy/2:r0.85  xu-wx/2,ym:r0.85  0.18*W,ym
+  stroke o  0.18*W,ym  W-wx/2,ym:r0.9  W-wx/2,-os+wy/2:r0.9  0,-os+wy/2
+
+glyph ii-cy U+0438 w=300+0.8*sv lsb=sbs rsb=sbs
+  stroke s  wx=sv*0.92  wx/2,0  wx/2,xh
+  stroke s  wx=sv*0.92  W-wx/2,0  W-wx/2,xh
+  use idiag h=xh T=s.wy
+
+glyph iishort-cy U+0439 base=ii-cy
+  use breve cx=W/2 by=lbrv
+
+glyph ka-cy U+043A w=300+0.85*sv lsb=sbs rsb=sbd
+  stroke s  wx/2,0  wx/2,xh
+  use karms x0=s.wx/2 sx=1 ky=255*xy h=xh c=0.58*W-s.wx/2 ta=W-0.95*sv lb=W-0.5*sv L=s
+
+glyph el-cy U+043B w=250+1.45*sv lsb=sba+4 rsb=sbs
+  let xl=0.5*sv+s.wx/2
+  stroke s  W-wx/2,0  W-wx/2,xh-wy/2:s  xl,xh-wy/2:s  xl,wy/2:rx=o.rx*0.55:ry=o.ry*0.55  0,wy/2
+
+glyph em-cy U+043C w=360+0.95*sv lsb=sbs rsb=sbs
+  let mw=sv*0.95 T=13+0.67*sv cx=W/2 yb=181*xy f=0.08*sv xt=13+0.39*sv
+  stroke s  wx=mw  wx/2,0  wx/2,xh
+  stroke s  wx=mw  W-wx/2,0  W-wx/2,xh
+  stroke s  wx=T wy=T cap0=h cap1=h  xt,xh  cx-f,yb:s  cx+f,yb:s  W-xt,xh
+
+glyph en-cy U+043D w=300+0.75*sv lsb=sbs rsb=sbs
+  stroke s  wx/2,0  wx/2,xh
+  stroke s  W-wx/2,0  W-wx/2,xh
+  stroke s  wx/2,248*xy  W-wx/2,248*xy
+
+glyph pe-cy U+043F w=272+0.834*sv lsb=sbs rsb=sbs-6
+  stroke o  wx/2,0  wx/2,xh-wy/2:s  W-wx/2,xh-wy/2  W-wx/2,0
+
+glyph te-cy U+0442 w=300+0.5*sv lsb=sba rsb=sba
+  stroke s  0,xh-wy/2  W,xh-wy/2
+  stroke s  W/2,0  W/2,xh-wy/2
+
+glyph ushort-cy U+045E base=y
+  use breve cx=W/2 by=lbrv
+
+glyph ef-cy U+0444 w=480+0.9*sv lsb=sbr rsb=sbr
+  stroke s  W/2,desc  W/2,asc
+  closed o  wx/2,-os+wy/2  W-wx/2,-os+wy/2  W-wx/2,xh+os-wy/2  wx/2,xh+os-wy/2
+
+glyph tse-cy U+0446 w=300+1.6*sv lsb=sbs rsb=sba+4
+  stroke s  wx/2,xh  wx/2,wy/2:s  W-wx/2,wy/2:s  W-wx/2,-dd
+  stroke s  W-1.5*s.wx,0  W-1.5*s.wx,xh
+
+glyph che-cy U+0447 w=272+0.8*sv lsb=sbs rsb=sbs
+  stroke s  wx=o.wx  W-wx/2,0  W-wx/2,xh
+  use shoulder ex=W-o.wx ey=200*xy sx=-1 sy=-1 ys=200*xy+o.wy+30 fx=o.wx/2 fy=xh R=o
+
+glyph sha-cy U+0448 w=480+1.15*sv lsb=sbs rsb=sbs
+  stroke s  wx/2,xh  wx/2,wy/2:s  W-wx/2,wy/2:s  W-wx/2,xh
+  stroke s  W/2,0  W/2,xh
+
+glyph shcha-cy U+0449 w=510+1.7*sv lsb=sbs rsb=sba+4
+  let xr=W-1.5*s.wx
+  stroke s  wx/2,xh  wx/2,wy/2:s  W-wx/2,wy/2:s  W-wx/2,-dd
+  stroke s  xr,0  xr,xh
+  stroke s  (s.wx/2+xr)/2,0  (s.wx/2+xr)/2,xh
+
+glyph hard-cy U+044A w=320+0.85*sv lsb=sba+4 rsb=sbr
+  let xs=0.2*W+s.wx/2
+  stroke s  0,xh-wy/2  xs,xh-wy/2:s  xs,0
+  use softbowl x0=xs ym=272*xy L=s R=o
+
+glyph yeru-cy U+044B w=420+1.45*sv lsb=sbs rsb=sbs
+  let xb=0.7*W
+  stroke s  wx/2,0  wx/2,xh
+  stroke s  W-wx/2,0  W-wx/2,xh
+  stroke o  s.wx/2,272*xy  xb-wx/2,272*xy:r1.1  xb-wx/2,wy/2-3:r1.1  s.wx/2,wy/2-3
+
+glyph soft-cy U+044C w=280+0.8*sv lsb=sbs rsb=sbr
+  stroke s  wx/2,0  wx/2,xh
+  use softbowl x0=s.wx/2 ym=272*xy L=s R=o
+
+glyph ereversed-cy U+044D w=229+0.589*sv lsb=19-0.029*sv rsb=sbr
+  stroke o  0,xh+os-wy/2  W-wx/2,xh+os-wy/2  W-wx/2,-os+wy/2  0,-os+wy/2
+  stroke s  0.32*W,245*xy  W-o.wx/2,245*xy
+
+glyph ie-ukr U+0454 base=c
+  stroke s  o.wx/2,245*xy  0.68*W,245*xy
+
+glyph yu-cy U+044E w=250+2.1*sv lsb=sbs rsb=sbr
+  let xo=s.wx+25+0.35*sv
+  stroke s  wx/2,0  wx/2,xh
+  stroke s  s.wx/2,245*xy  xo+o.wx/2,245*xy
+  closed o  xo+wx/2,-os+wy/2  W-wx/2,-os+wy/2  W-wx/2,xh+os-wy/2  xo+wx/2,xh+os-wy/2
+
+glyph ya-cy U+044F w=300+0.85*sv lsb=sbd+6 rsb=sbs
+  let yb=(228-0.08*sv)*xy
+  stroke s  W-wx/2,0  W-wx/2,xh
+  use yabowl x0=W-s.wx/2 top=xh yb=yb R=o
+  stroke s  wx=sv*0.95 cap0=h cap1=h  0.4*W,yb  0.5*sv,0
+
+glyph yi-ukr U+0457 w=2+0.95*sv lsb=76-0.137*sv rsb=76-0.137*sv
+  stroke S  wx=W  W/2,0  W/2,xh
+  use dier cx=W/2 by=ldot
+
+# ---------------------------------------------------------------- signs used with Cyrillic
+glyph numero U+2116 w=370+0.813*sv+(42+0.12*sv)+(150+0.55*sv) lsb=82.5-0.186*sv rsb=0.8*SBr
+  # N + raised small o with a bar under it
+  let wn=370+0.813*sv ox=wn+42+0.12*sv t=0.55*sv+12 u=0.8*sh oy0=0.40*cap ub=0.25*cap
+  let o=0.238*sv-5.8 hw=(7+0.965*sv)/2 xa=o xb=wn-o s=(xb-xa)/cap
+  stroke S  wx=sv*0.92  wx/2,0  wx/2,cap
+  stroke S  wx=sv*0.92  wn-wx/2,0  wn-wx/2,cap
+  fill S  0,cap  xa+hw,cap  wn,(hw-o)/s  wn,0  xb-hw,0  0,(xb-hw)/s
+  closed O  wx=t wy=t  ox+wx/2,oy0+wy/2:r0.55  W-wx/2,oy0+wy/2:r0.55  W-wx/2,cap-wy/2:r0.55  ox+wx/2,cap-wy/2:r0.55
+  stroke S  wx=u wy=u  ox,ub  W,ub
+
+glyph ruble U+20BD w=367+1.174*sv lsb=SBa+4 rsb=41-0.177*sv
+  # Р with a horizontal bar across the stem, below the bowl
+  let e=26+0.42*sv yb=(289-0.105*sv)*cy
+  stroke S  e+wx/2,0  e+wx/2,cap
+  stroke O  e+S.wx/2,cap+2-wy/2  W-wx/2,cap+2-wy/2:r1.07  W-wx/2,yb:r1.07  e+S.wx/2,yb
+  let yr=(yb-O.wy/2)/2+4
+  stroke S  wy=0.92*sh  0,yr  e+0.62*(W-e),yr

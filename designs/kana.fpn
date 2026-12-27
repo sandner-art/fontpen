@@ -1,0 +1,22 @@
+# Gemunu-style kana: centerlines traced from M PLUS 1 (SIL OFL 1.1), redrawn
+# with the pen K below. Stroke weight is 95% of the Latin stem (vertical);
+# corners use the same squarish rounding as the Latin (k=0.70).
+include squarish_sans.fpn
+
+pen K  wx=0.95*sv  wy=0.87*sv  rx=20+0.6*wx  ry=20+0.6*wy  ri=3  k=0.70
+
+include kana_traced.fpn
+
+# Hand overrides where tracing needs help
+glyph kana30ED U+30ED w=900 lsb=0 rsb=0
+  closed K  140,40  760,40  760,603  140,603
+
+glyph kana30FB U+30FB w=900 lsb=0 rsb=0
+  let d=max(K.wx*0.7,36)
+  fill K  450-d,316-d:c  450+d,316-d:c  450+d,316+d:c  450-d,316+d:c
+
+# ヾ (in JIS X 0208 but not in M PLUS 1): ヽ moved left + the dakuten of ゞ
+glyph kana30FE U+30FE w=900 lsb=0 rsb=0
+  stroke K  262,521  434,319  565,106
+  stroke K  592,666  651,573  699,464
+  stroke K  463,607  534,492  571,406
