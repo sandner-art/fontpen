@@ -3,6 +3,7 @@ message: "If you use fontpen, please cite it as below."
 title: "fontpen: skeleton + pen font engine and game-font toolchain"
 authors:
   - name: "sandner-art"
+license: Apache-2.0
 version: "0.8.0"
 date-released: "2026-12-27"
 repository-code: "https://github.com/sandner-art/fontpen"

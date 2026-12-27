@@ -263,7 +263,12 @@ version plus a concept DOI for all versions) for the README badge.
 
 ## Licence
 
+The fontpen code is licensed under the **Apache License 2.0** (`LICENSE`), copyright
+2026 sandner-art. `NOTICE` lists the few files that stay under the SIL Open Font
+License 1.1 because they are derived from OFL fonts (the traced kana, proof sheets
+of Gemunu Libre Game).
+
 Fonts built with fontpen from OFL fonts stay under the SIL Open Font License 1.1:
 `tools/set_credits.py` keeps the original copyright notices and credits the
-modifications. The licence of the fontpen code itself is in `LICENSE`.
+modifications.
 

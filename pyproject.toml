@@ -4,6 +4,8 @@ version = "0.8.0"
 description = "Skeleton + pen font engine and game-font toolchain: draw glyphs as centerlines, extend existing OFL fonts (Cyrillic, Vietnamese, CJK companions), kerning and checks for Unity."
 readme = "README.md"
 authors = [{ name = "sandner-art" }]
+license = { text = "Apache-2.0" }
+classifiers = ["License :: OSI Approved :: Apache Software License"]
 requires-python = ">=3.10"
 dependencies = [
     "fonttools>=4.50",

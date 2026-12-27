@@ -1,8 +1,24 @@
 {
   "title": "fontpen: skeleton + pen font engine and game-font toolchain",
   "upload_type": "software",
-  "creators": [{ "name": "sandner-art" }],
+  "creators": [
+    {
+      "name": "sandner-art"
+    }
+  ],
   "description": "fontpen draws glyphs as centerline skeletons swept by a pen and builds valid font files with fontmake. It is also the toolchain behind the game fonts Gemunu Libre Game, Dosis Game and Gemunu Game JP/SC/TC/KR: Cyrillic and Vietnamese drawn in the style of existing OFL fonts, kerning for Unity (legacy kern table and GPOS), spacing that works without kerning, CJK companions, naming checks, and an end-to-end rebuild from the Google Fonts sources.",
-  "keywords": ["fonts", "typography", "font engineering", "OpenType", "Cyrillic", "Vietnamese", "CJK", "Unity", "kerning", "skeleton fonts"],
-  "access_right": "open"
+  "keywords": [
+    "fonts",
+    "typography",
+    "font engineering",
+    "OpenType",
+    "Cyrillic",
+    "Vietnamese",
+    "CJK",
+    "Unity",
+    "kerning",
+    "skeleton fonts"
+  ],
+  "access_right": "open",
+  "license": "Apache-2.0"
 }

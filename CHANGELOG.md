@@ -17,6 +17,8 @@ history; the game fonts built with each version are noted.
   `cjk_legacy_specimen.py`.
 * Parameter files moved from `out/` to `data/` (`cjk_weight_map.json`, `dosis_fit/`).
 * `pyproject.toml` (author, dependencies), `.gitignore`, this changelog.
+* Licence: Apache 2.0 for the code (`LICENSE`, `NOTICE`), OFL 1.1 kept for the
+  files derived from OFL fonts; `CITATION.cff` and `.zenodo.json` for Zenodo.
 
 ## 0.7.0 — 2026-12-15
 
